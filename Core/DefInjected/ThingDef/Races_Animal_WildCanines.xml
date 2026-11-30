@@ -1,14 +1,18 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
-    <!-- EN: arctic fox -->
+  <!-- EN: arctic fox -->
   <Fox_Arctic.label>จิ้งจอกหิมะ</Fox_Arctic.label>
   <!-- EN: A small predator adapted for cold climates. It usually hunts small game like mice and voles, sometimes burrowing through a meter of snow to reach its prey. -->
   <Fox_Arctic.description>นักล่าขนาดเล็ก ผู้ปรับตัวเข้ากับภูมิอากาศหนาว ปกติมันล่าสัตว์เล็กๆเช่น หนู หนูนา เป็นต้น บางครั้งก็ขุดโพรงนับเมตรลงใต้หิมะเพื่อล่าเหยื่อ</Fox_Arctic.description>
   <!-- EN: left claw -->
   <Fox_Arctic.tools.left_claw.label>กรงเล็บซ้าย</Fox_Arctic.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Fox_Arctic.tools.left_claw.labelNoLocation>TODO</Fox_Arctic.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Fox_Arctic.tools.right_claw.label>กรงเล็บขวา</Fox_Arctic.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Fox_Arctic.tools.right_claw.labelNoLocation>TODO</Fox_Arctic.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Fox_Arctic.tools.head.label>หัว</Fox_Arctic.tools.head.label>
   
@@ -20,8 +24,12 @@
   <Fox_Fennec.race.meatLabel>เนื้อจิ้งจอก</Fox_Fennec.race.meatLabel>
   <!-- EN: left claw -->
   <Fox_Fennec.tools.left_claw.label>กรงเล็บซ้าย</Fox_Fennec.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Fox_Fennec.tools.left_claw.labelNoLocation>TODO</Fox_Fennec.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Fox_Fennec.tools.right_claw.label>กรงเล็บขวา</Fox_Fennec.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Fox_Fennec.tools.right_claw.labelNoLocation>TODO</Fox_Fennec.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Fox_Fennec.tools.head.label>หัว</Fox_Fennec.tools.head.label>
   
@@ -31,8 +39,12 @@
   <Fox_Red.description>สุนัขสันโดษ วิวัฒนาการมาเพื่อล่าสัตว์เล็กในเขตอบอุ่น บรรดาเจ้าของฟาร์มไก่ทั้งหลายเกลียดหมาจิ้งจอกนัก จากการที่มันสามารถฟาดไก่เรียบทั้งกรงได้ภายในไม่ถึงนาที</Fox_Red.description>
   <!-- EN: left claw -->
   <Fox_Red.tools.left_claw.label>กรงเล็บซ้าย</Fox_Red.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Fox_Red.tools.left_claw.labelNoLocation>TODO</Fox_Red.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Fox_Red.tools.right_claw.label>กรงเล็บขวา</Fox_Red.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Fox_Red.tools.right_claw.labelNoLocation>TODO</Fox_Red.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Fox_Red.tools.head.label>หัว</Fox_Red.tools.head.label>
   
@@ -42,8 +54,12 @@
   <Wolf_Arctic.description>สายพันธุ์อาติกของหมาป่าเก่าแก่จากโลก ในสถานะฝูงนักล่า หมาป่ามีสภาพสังคมที่ซับซ้อนและฉลาดอย่างน่ากลัว</Wolf_Arctic.description>
   <!-- EN: left claw -->
   <Wolf_Arctic.tools.left_claw.label>กรงเล็บซ้าย</Wolf_Arctic.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Wolf_Arctic.tools.left_claw.labelNoLocation>TODO</Wolf_Arctic.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Wolf_Arctic.tools.right_claw.label>กรงเล็บขวา</Wolf_Arctic.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Wolf_Arctic.tools.right_claw.labelNoLocation>TODO</Wolf_Arctic.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Wolf_Arctic.tools.head.label>หัว</Wolf_Arctic.tools.head.label>
   
@@ -55,8 +71,12 @@
   <Wolf_Timber.race.meatLabel>เนื้อหมาป่า</Wolf_Timber.race.meatLabel>
   <!-- EN: left claw -->
   <Wolf_Timber.tools.left_claw.label>กรงเล็บซ้าย</Wolf_Timber.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Wolf_Timber.tools.left_claw.labelNoLocation>TODO</Wolf_Timber.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Wolf_Timber.tools.right_claw.label>กรงเล็บขวา</Wolf_Timber.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Wolf_Timber.tools.right_claw.labelNoLocation>TODO</Wolf_Timber.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Wolf_Timber.tools.head.label>หัว</Wolf_Timber.tools.head.label>
   

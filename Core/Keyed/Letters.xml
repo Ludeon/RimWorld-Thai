@@ -10,16 +10,20 @@
   <RejectLetter>ปฏิเสธ</RejectLetter>
   <!-- EN: Read more -->
   <ReadMore>อ่านเพิ่ม</ReadMore>
+  <!-- EN: You have {0} more letters -->
+  <MoreLetters>TODO</MoreLetters>
 
   <!-- EN: Summer -->
   <LetterLabelFirstSummerWarning>ฤดูร้อน</LetterLabelFirstSummerWarning>
-  <!-- EN: Summer has begun! But winter is coming.\n\nYour food crops won't grow in the winter cold. Be sure to store enough food to survive. You can build a walk-in refrigerator to prevent food from spoiling.\n\nBuy, steal, or make some parkas, or you'll freeze when you step outside. -->
+  <!-- EN: Summer has begun! But winter is coming.\n\nYour food crops won't grow in the winter cold. Be sure to store enough food to survive. You can build a walk-in refrigerator to prevent food from spoiling.\n\nTo prepare for winter, buy, steal, or make some parkas, or you'll freeze when you step outside. -->
   <FirstSummerWarning>หน้าร้อนเริ่มขึ้นแล้ว! แต่หน้าหนาวกำลังคืบคลานเข้ามา\n\nพืชผลอาหารของคุณจะไม่เจริญเติบโตในช่วงฤดูหนาว โปรดแน่ใจว่าคุณได้จัดเก็บอาหารไว้เพียงพอต่อการมีชีวิตรอด คุณสามารถสร้างห้องทำความเย็นเพื่อป้องกันอาหารเน่าเสียได้\n\nควรเตรียมเสื้อคลุมไว้ ไม่ว่าจะซื้อ ขโมย หรือทำเองก็ตาม ไม่งั้นคุณอาจแข็งตายเมื่อออกไปกลางแจ้ง</FirstSummerWarning>
 
   <!-- EN: Relations with {0} have broken down completely. They are now hostile to you. -->
   <LetterRelationsChange_Hostile>ความสัมพันธ์กับ {0} ได้พังทลายลงอย่างสมบูรณ์ ตอนนี้พวกเขาเป็นศัตรูกับคุณ</LetterRelationsChange_Hostile>  
   <!-- EN: They will conduct periodic raids on your colony and caravans, and refuse to trade with you. If you want to improve relations, you can still offer them gifts using caravans or transport pods.\n\nThis happened because goodwill ({0}) has fallen below {1}. In order to restore neutral relations, goodwill must reach {2} again. -->
-  <LetterRelationsChange_HostileGoodwillDescription>พวกเขาจะทำการบุกโจมตีอาณานิคมและกองคาราวานของคุณเป็นระยะ และปฏิเสธที่จะทำการค้ากับคุณ หากคุณต้องการปรับปรุงความสัมพันธ์ คุณยังสามารถเสนอของขวัญให้พวกเขาได้โดยใช้คาราวานหรือรถขนส่ง\n\nสิ่งนี้เกิดขึ้นเนื่องจากค่าความนิยม ({0}) ลดลงต่ำกว่า {1} เพื่อฟื้นฟูความสัมพันธ์ที่เป็นกลาง ค่าความนิยมต้องไปถึง {2} อีกครั้ง</LetterRelationsChange_HostileGoodwillDescription>  
+  <LetterRelationsChange_HostileGoodwillDescription>พวกเขาจะทำการบุกโจมตีอาณานิคมและกองคาราวานของคุณเป็นระยะ และปฏิเสธที่จะทำการค้ากับคุณ หากคุณต้องการปรับปรุงความสัมพันธ์ คุณยังสามารถเสนอของขวัญให้พวกเขาได้โดยใช้คาราวานหรือรถขนส่ง\n\nสิ่งนี้เกิดขึ้นเนื่องจากค่าความนิยม ({0}) ลดลงต่ำกว่า {1} เพื่อฟื้นฟูความสัมพันธ์ที่เป็นกลาง ค่าความนิยมต้องไปถึง {2} อีกครั้ง</LetterRelationsChange_HostileGoodwillDescription>
+  <!-- EN: They will conduct periodic raids on your colony and caravans, and refuse to trade with you.\n\nThis happened because goodwill ({0}) has fallen below {1}. In order to restore neutral relations, goodwill must reach {2} again. -->
+  <LetterRelationsChange_HostileGoodwillDescription_NoGifting>TODO</LetterRelationsChange_HostileGoodwillDescription_NoGifting>
 
   <!-- EN: Relations with {0} have warmed. They now consider you neutral and will no longer attack you. -->
   <LetterRelationsChange_NeutralFromHostile>ความสัมพันธ์กับ {0} อุ่นขึ้น ตอนนี้พวกเขาถือว่าคุณเป็นกลางและจะไม่โจมตีคุณอีกต่อไป</LetterRelationsChange_NeutralFromHostile>
@@ -45,7 +49,7 @@
   <!-- EN: Death -->
   <Death>เสียชีวิต</Death>
 
-  <!-- EN: A {1_label} has short-circuited in the rain and started a fire. -->
+  <!-- EN: A {1_label} has short-circuited due to precipitation and started a fire. -->
   <ShortCircuitRain>{1_label} ลัดวงจรในสายฝนและเริ่มลุกไหม้</ShortCircuitRain>
 
   <!-- EN: Area revealed -->
@@ -76,7 +80,9 @@
   <LetterLabelBirthday>วันเกิด</LetterLabelBirthday>
   <!-- EN: It's {0}'s chronological birthday today! Biologically, {1} is {3} years old.\n\nChronologically, {1} just turned {2}.\n\nNote that since people don't age while in cryptosleep, chronological birthday is separate from biological birthday. -->
   <BirthdayChronological>วันนี้เป็นวันเกิดทางกาลภาพของ {0}! ในทางชีวภาพ {1} มีอายุ {3} ปี\n\nทางกาลภาพ {1} มีอายุเข้า {2} ปี\n\nโปรดเข้าใจว่ามนุษย์ไม่แก่ลงในระหว่างหลับในคริปโตสลีป วันเกิดทางกาลภาพจึงแยกออกจากวันเกิดทางชีวภาพ</BirthdayChronological>
-  <!-- EN: {0_nameFull} has reached the biological age of {1}.\n\nUnfortunately, {0_nameFull} has gained the following diseases due to aging:\n{2} -->
+  <!-- EN: {0_nameFull} has reached the biological age of {1}. -->
+  <LetterBirthdayBiological>TODO</LetterBirthdayBiological>
+  <!-- EN: Unfortunately, {0_nameFull} has gained the following diseases due to aging -->
   <BirthdayBiologicalAgeInjuries>{0_nameFull} มีอายุทางชีวภาพเข้า {1} ปี\n\nน่าเสียดายที่ {0_nameFull} จะได้รับโรคต่อไปนี้ เนื่องจากการแก่ตัวลง:\n{2}</BirthdayBiologicalAgeInjuries>
 
   <!-- EN: Disease -->
@@ -291,6 +297,8 @@
   <LetterLabelFactionBaseDefeated>ฐานถูกทำลาย</LetterLabelFactionBaseDefeated>
   <!-- EN: The enemy settlement {0} has been destroyed.\n\nIn {1}, your caravan will be attacked by enemies. They will begin sending forces to attack the caravan, unless it reforms and leaves. -->
   <LetterFactionBaseDefeated>ฐานของศัตรู {0} ถูกทำลาย\n\nใน {1} กองคาราวานจะรวมตัวกันอัตโนมัติ คุณสามารถจัดกองคาราวานได้ทันทีในหน้า 'โลก' ด้วยการคลิกฐานที่ถูกทำลาย และเลือก 'จัดกองคาราวาน*</LetterFactionBaseDefeated>
+  <!-- EN: The enemy settlement {0} has been destroyed. -->
+  <LetterFactionBaseDefeatedNoRaids>TODO</LetterFactionBaseDefeatedNoRaids>
   <!-- EN: Since this was their last settlement, {0} has been defeated. -->
   <LetterFactionBaseDefeated_FactionDestroyed>นี่เป็นฐานสุดท้ายของ {0}, ซึ่งหมายความว่าฝ่ายนี้จะไม่มีอีกต่อไป</LetterFactionBaseDefeated_FactionDestroyed>
 
@@ -409,8 +417,10 @@
   <!-- Rescue quest -->
   <!-- EN: Rescuee joins -->
   <LetterLabelRescueQuestFinished>ผู้ถูกช่วยเหลือเข้าร่วม</LetterLabelRescueQuestFinished>
-  <!-- EN: You have rescued {PAWN_nameDef} and {PAWN_pronoun} has joined your group.\n\nYou can take {PAWN_objective} with you by reforming the caravan in the World screen by selecting this area and choosing the "Reform caravan" option. -->
+  <!-- EN: You have rescued {PAWN_nameDef} and {PAWN_pronoun} has joined your group. -->
   <LetterRescueQuestFinished>คุณได้ช่วยเหลือ {PAWN_nameDef} {PAWN_pronoun}จึงเข้ารวมกับกลุ่มของคุณ\n\nคุณสามารถนำ{PAWN_objective}ไปกับคุณได้ ด้วยการจัดกองคาราวานใหม่ในหน้า 'โลก' ด้วยการเลือกพื้นที่นี้ และเลือก 'จัดกองคาราวาน'</LetterRescueQuestFinished>
+  <!-- EN: \n\nYou can now take {PAWN_objective} with you. To do so, open the World screen, select this site and choose the "Reform caravan" command. -->
+  <LetterRescueQuestFinishedCaravanExtra>TODO</LetterRescueQuestFinishedCaravanExtra>
 
   <!-- Predator hunting colonist -->
   <!-- EN: {PREDATOR_labelShort} hunting {PREY_definite} -->
@@ -419,36 +429,36 @@
   <LetterPredatorHuntingColonist>{PREDATOR} กำลังออกล่า {PREY_definite} เป็นอาหาร!</LetterPredatorHuntingColonist>
 
   <!-- Disease -->
-  <!-- EN: {0} blocked {1} on: {2}. -->
+  <!-- EN: {0} blocked {1} on -->
   <LetterDisease_Blocked>{0} ต่อต้าน {1} บน: {2}</LetterDisease_Blocked>
   <!-- EN: Disease: {0} -->
   <LetterLabelTraitDisease>โรค ({0})</LetterLabelTraitDisease>
   <!-- EN: {PAWN_label} has gotten sick from {1}.\n\nEnsure you have a medical bed and a doctor. Make sure that {PAWN_pronoun} gets proper treatment and spends as much time in bed as possible. -->
   <LetterTraitDisease>{PAWN_label} เกิดป่วยจากโรค {1}\n\nให้แน่ใจว่าคุณมีเตียงพยาบาลและหมอ ตรวจให้แน่ใจว่า{PAWN_pronoun}ได้รับการรักษาที่ถูกต้อง และใช้เวลาบนเตียงมาที่สุดเท่าที่เป็นไปได้</LetterTraitDisease>
 
-  <!-- Surgery -->
-  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
-  <LetterLabelSurgeryFailed>การผ่าตัดล้มเหลวใน {PATIENT_labelShort}</LetterLabelSurgeryFailed>
-  <!-- EN: {SURGEON_labelShort} has failed in a minor way while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
-  <MessageMedicalOperationFailureMinor>{SURGEON_labelShort} พลาดเล็กๆน้อยๆในขณะดำเนินการให้ {PATIENT_labelShort} ({RECIPE_label})</MessageMedicalOperationFailureMinor> <!-- NewTemp rename to LetterTextOperationFailureMinor globally-->
-  <!-- EN: {SURGEON_labelShort} has failed catastrophically while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
-  <MessageMedicalOperationFailureCatastrophic>{SURGEON_labelShort} ผิดพลาดใหญ่หลวงในขณะดำเนินการให้ {PATIENT_labelShort} ({RECIPE_label})</MessageMedicalOperationFailureCatastrophic> <!-- NewTemp rename to LetterTextOperationFailureCatastrophic globally-->
-  <!-- EN: {SURGEON_labelShort} has failed in a ridiculous way while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
-  <MessageMedicalOperationFailureRidiculous>{SURGEON_labelShort} พลาดแบบแปลกๆในขณะดำเนินการให้ {PATIENT_labelShort} ({RECIPE_label})</MessageMedicalOperationFailureRidiculous> <!-- NewTemp rename to LetterTextOperationFailureRidiculous globally-->
-  <!-- EN: {SURGEON_labelShort} has committed a fatal error while operating on {PATIENT_labelShort} because of the special challenges of: {2}. -->
-  <MessageMedicalOperationFailureFatal>{SURGEON_labelShort} เกิดล้มเหลวร้ายแรงในขณะดำเนินการให้ {PATIENT_labelShort} เนื่องจากอุปสรรคพิเศษ: {2}</MessageMedicalOperationFailureFatal> <!-- NewTemp rename to LetterTextOperationFailureFatal globally-->
-
   <!-- Quests -->
-  <!-- EN: A new quest has become available. It is called '{0}'. -->
-  <LetterQuestBecameAvailable>เควสใหม่เปิดให้ทำ เรียกว่า '{0}'</LetterQuestBecameAvailable>
-  <!-- EN: If you don't accept the quest within {0}, it will expire. -->
-  <LetterQuestRequiresAcceptance>ถ้าคุณไม่ยอมรับเควส {0}, เควสจะหมดอายุ</LetterQuestRequiresAcceptance>
-  <!-- EN: A new quest has become active. It is called '{0}'. -->
-  <LetterQuestBecameActive>กำลังทำเควสใหม่ เรียกว่า '{0}'</LetterQuestBecameActive>
+  <!-- EN: Quest available: {0} -->
+  <LetterLabelQuestAvailableTitle>TODO</LetterLabelQuestAvailableTitle>
   <!-- EN: Quest active: {0} -->
-  <LetterQuestAutomaticallyAcceptedTitle>กำลังทำเควส: {0}</LetterQuestAutomaticallyAcceptedTitle>
+  <LetterLabelQuestAutomaticallyAcceptedTitle>TODO</LetterLabelQuestAutomaticallyAcceptedTitle>
+  <!-- EN: {DISCOVEREDFROM} a new quest. -->
+  <LetterNewQuest>TODO</LetterNewQuest>
+  <!-- EN: A new quest is available. -->
+  <LetterNewQuestFromUnknown>TODO</LetterNewQuestFromUnknown>
+  <!-- EN: The quest is called '{0}'. -->
+  <LetterQuestIsNamed>TODO</LetterQuestIsNamed>
   <!-- EN: It will expire in {0}. -->
   <LetterQuestActiveNowTime>จะหมดอายุใน {0}</LetterQuestActiveNowTime>
+  <!-- EN: If you don't accept the quest within {0}, it will expire. -->
+  <LetterQuestRequiresAcceptance>ถ้าคุณไม่ยอมรับเควส {0}, เควสจะหมดอายุ</LetterQuestRequiresAcceptance>
+  <!-- EN: While reading {BOOK_labelNoParenthesis}, {READER_nameDef} discovered -->
+  <QuestDiscoveredFromBook>TODO</QuestDiscoveredFromBook>
+  <!-- EN: While talking with the trader {TRADER_nameDef}, {NEGOTIATOR_nameDef} learned of -->
+  <QuestDiscoveredFromTrader>TODO</QuestDiscoveredFromTrader>
+  <!-- EN: To show {RECEIVER_possessive} gratitude for your charity, the beggar {RECEIVER_nameDef} shared a secret with {GIVER_nameDef}.\n\nYou have learned of -->
+  <QuestDiscoveredFromBeggar>TODO</QuestDiscoveredFromBeggar>
+  <!-- EN: You have discovered -->
+  <QuestDiscoveredFromDebug>TODO</QuestDiscoveredFromDebug>
 
   <!-- Quest drop pods arrived -->
   <!-- EN: Pods arrived -->
@@ -552,5 +562,58 @@
   <LetterLabelSiteCountdownStarted>ตรวจพบคาราวาน</LetterLabelSiteCountdownStarted>
   <!-- EN: Your caravan has been detected. In {0}, reinforcing {1} from {2} will begin arriving in the area.\n\nReform your caravan and begin moving to avoid the {1}. A timer counting down to their arrival is now visible. -->
   <LetterTextSiteCountdownStarted>คาราวานของคุณถูกตรวจพบ ใน {0} การเสริมกำลัง {1} จาก {2} จะเริ่มเข้ามาในพื้นที่\n\nปฏิรูปกองคาราวานของคุณและเริ่มเคลื่อนที่เพื่อหลีกเลี่ยง {1} มองเห็นตัวจับเวลานับถอยหลังถึงการมาถึงของพวกเขาแล้ว</LetterTextSiteCountdownStarted>
+
+  <!-- EN: Unwavering prisoner -->
+  <LetterLabelUnrecruitablePawnCaptured>TODO</LetterLabelUnrecruitablePawnCaptured>
+  <!-- EN: {PAWN_nameDef} is unwaveringly loyal to their home and will refuse to be recruited entirely.\n\nYou can see whether someone is unwaveringly loyal by selecting them. -->
+  <LetterTextUnrecruitablePawnCaptured>TODO</LetterTextUnrecruitablePawnCaptured>
+  <!-- EN: enslave {PAWN_objective} -->
+  <OptionalEnslaveDesc>TODO</OptionalEnslaveDesc>
+
+  <!-- Lung rot -->
+  <!-- EN: {PAWN} has gotten sick from {1} due to long-term exposure to rot stink gas (which is given off by rotting corpses).\n\nEnsure you have a medical bed and a doctor. Make sure that {PAWN_definite} gets proper treatment. -->
+  <LetterTextLungRot>TODO</LetterTextLungRot>
+
+  <!-- Join Offer -->
+  <!-- EN: Join offer: {PAWN_nameDef} -->
+  <LetterJoinOfferLabel>TODO</LetterJoinOfferLabel>
+  <!-- EN: {PAWN_nameDef} wishes to join your faction. -->
+  <LetterJoinOfferTitle>TODO</LetterJoinOfferTitle>
+  <!-- EN: {PAWN_nameDef} believes that {PAWN_pronoun} is happy at {MAP_definite}. {PAWN_pronoun} wishes to join you permanently. -->
+  <LetterJoinOfferText>TODO</LetterJoinOfferText>
+  <!-- EN: Accept -->
+  <LetterJoinOfferAccept>TODO</LetterJoinOfferAccept>
+
+  <!-- Speeches -->
+  <!-- EN: {ORGANIZER_labelShort} has finished {ORGANIZER_possessive} speech. -->
+  <LetterFinishedSpeech>TODO</LetterFinishedSpeech>
+  <!-- EN: It was truly atrocious - halting, full of awkward jokes and depressing stories. -->
+  <LetterTerribleSpeech>TODO</LetterTerribleSpeech>
+  <!-- EN: It was uninspiring - unoriginal, droning and lacking any sense of passion. -->
+  <LetterUninspiringSpeech>TODO</LetterUninspiringSpeech>
+  <!-- EN: It was encouraging and well-delivered. -->
+  <LetterEncouragingSpeech>TODO</LetterEncouragingSpeech>
+  <!-- EN: It was remarkably inspiring, full of intensity and purpose. -->
+  <LetterInspirationalSpeech>TODO</LetterInspirationalSpeech>
+  <!-- EN: The following people were particularly moved by the speech and are now inspired: -->
+  <LetterSpeechInspiredListeners>TODO</LetterSpeechInspiredListeners>
+  <!-- EN: Thanks to {SPEAKER_nameIndef}'s remarkable speech, {PAWN_nameIndef} has experienced an inspiration! -->
+  <LetterSpeechInspiration>TODO</LetterSpeechInspiration>
+  <!-- EN: Because the speech was interrupted after only {0} completed, it wasn't as effective. -->
+  <LetterSpeechInterrupted>TODO</LetterSpeechInterrupted>
+  <!-- EN: {0}'s speech was cancelled before reaching 50% completion. It had no effect. -->
+  <LetterSpeechCancelled>TODO</LetterSpeechCancelled>
+  <!-- EN: Speech cancelled -->
+  <LetterLabelSpeechCancelled>TODO</LetterLabelSpeechCancelled>
+
+  <!-- UNUSED -->
+  <LetterLabelSurgeryFailed>การผ่าตัดล้มเหลวใน {PATIENT_labelShort}</LetterLabelSurgeryFailed>
+  <MessageMedicalOperationFailureMinor>{SURGEON_labelShort} พลาดเล็กๆน้อยๆในขณะดำเนินการให้ {PATIENT_labelShort} ({RECIPE_label})</MessageMedicalOperationFailureMinor>
+  <MessageMedicalOperationFailureCatastrophic>{SURGEON_labelShort} ผิดพลาดใหญ่หลวงในขณะดำเนินการให้ {PATIENT_labelShort} ({RECIPE_label})</MessageMedicalOperationFailureCatastrophic>
+  <MessageMedicalOperationFailureRidiculous>{SURGEON_labelShort} พลาดแบบแปลกๆในขณะดำเนินการให้ {PATIENT_labelShort} ({RECIPE_label})</MessageMedicalOperationFailureRidiculous>
+  <MessageMedicalOperationFailureFatal>{SURGEON_labelShort} เกิดล้มเหลวร้ายแรงในขณะดำเนินการให้ {PATIENT_labelShort} เนื่องจากอุปสรรคพิเศษ: {2}</MessageMedicalOperationFailureFatal>
+  <LetterQuestBecameAvailable>เควสใหม่เปิดให้ทำ เรียกว่า '{0}'</LetterQuestBecameAvailable>
+  <LetterQuestBecameActive>กำลังทำเควสใหม่ เรียกว่า '{0}'</LetterQuestBecameActive>
+  <LetterQuestAutomaticallyAcceptedTitle>กำลังทำเควส: {0}</LetterQuestAutomaticallyAcceptedTitle>
 
 </LanguageData>

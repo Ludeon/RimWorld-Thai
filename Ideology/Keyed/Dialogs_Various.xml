@@ -2,8 +2,6 @@
 <LanguageData>
 
   <!-- Misc -->
-  <!-- EN: add -->
-  <Add>เพิ่ม</Add>
   <!-- EN: Trading animal products bonus -->
   <TradingAnimalProduceBonus>โบนัสซื้อขายผลิตภัณฑ์จากสัตว์</TradingAnimalProduceBonus>
   <!-- EN: Slaves -->
@@ -12,10 +10,16 @@
   <DominantStyle>สไตล์ที่โดดเด่น</DominantStyle>
   <!-- EN: Date -->
   <Date>วันที่</Date>
+  <!-- EN: The following development points will be awarded depending on the ritual outcome -->
+  <RitualDevelopmentPointRewards>TODO</RitualDevelopmentPointRewards>
+  <!-- EN: Use global style -->
+  <UseGlobalStyle>TODO</UseGlobalStyle>
+  <!-- EN: No style variations available -->
+  <NoStylesAvailable>TODO</NoStylesAvailable>
 
   <!-- EN: Choose the symbolic structure of your ideoligion. This only affects symbols - it does not affect gameplay. -->
   <ChooseStructureMemesInfo>เลือกโครงสร้างเชิงสัญลักษณ์ของอุดมคติของคุณ สิ่งนี้มีผลกับสัญลักษณ์เท่านั้น - ไม่ส่งผลต่อการเล่นเกม</ChooseStructureMemesInfo>
-  <!-- EN: Choose {0}-{1} memes to form the foundational ideas of this ideoligion. Some of these have much more gameplay impact than others. -->
+  <!-- EN: Choose {0}-{1} memes to form the foundational ideas of this ideoligion. -->
   <ChooseNormalMemesInfo>TODO</ChooseNormalMemesInfo>
   <!-- EN: Choose at least {0} meme. -->
   <NotEnoughMemes>TODO</NotEnoughMemes>
@@ -25,16 +29,43 @@
   <ChooseStructureMeme>เลือกโครงสร้าง</ChooseStructureMeme>
   <!-- EN: {0_label} and {1_label} are incompatible. -->
   <IncompatibleMemes>{0_label} และ {1_label} ไม่เข้ากัน</IncompatibleMemes>
+  <!-- EN: Some of these have much more gameplay impact than others. -->
+  <SomeMemesHaveMoreImpact>TODO</SomeMemesHaveMoreImpact>
+  <!-- EN: Choose one meme to form the initial idea of this ideoligion. You will add more memes as the ideoligion develops over time. -->
+  <ChooseNormalMemesFluidIdeoInfo>TODO</ChooseNormalMemesFluidIdeoInfo>
+  <!-- EN: Choose a meme or remove a meme. -->
+  <ChooseOrRemoveMeme>TODO</ChooseOrRemoveMeme>
+  <!-- EN: Reset changes -->
+  <ReformIdeoResetChanges>TODO</ReformIdeoResetChanges>
+  <!-- EN: Choose {0} meme. -->
+  <NotEnoughMemesFluidIdeo>TODO</NotEnoughMemesFluidIdeo>
+
+  <!-- EN: {0} will re-randomize any precepts you have edited.\n\nDo you wish to continue? -->
+  <ChangesRandomizePrecepts>TODO</ChangesRandomizePrecepts>
+  <!-- EN: The following precepts are incompatible with this new meme selection and will be removed:\n\n{0}\n\nDo you wish to continue? -->
+  <ChangesRemovePrecepts>TODO</ChangesRemovePrecepts>
   
   <!-- EN: Room requirements -->
   <RoomRequirements>ข้อกำหนดห้อง Room</RoomRequirements>
-  
+  <!-- EN: The ideoligion you are loading has memes that are incompatible with a new fluid ideoligion and its memes will need to be chosen again (fluid ideoligions may only start with one low-impact meme). -->
+  <ConfirmChangeMemesForFluidIdeo>TODO</ConfirmChangeMemesForFluidIdeo>
+  <!-- EN: The following memes are incompatible -->
+  <ConfirmIncompatibleMemes>TODO</ConfirmIncompatibleMemes>
+  <!-- EN: Would you like to continue? -->
+  <ConfirmChangeMemesForFluidIdeoContinue>TODO</ConfirmChangeMemesForFluidIdeoContinue>
+
   <!-- EN: role -->
   <Role>บทบาท</Role>
   <!-- EN: Assign role -->
   <ChooseRole>กำหนดบทบาท</ChooseRole>
+  <!-- EN: Choose new role -->
+  <ChooseNewRole>TODO</ChooseNewRole>
   <!-- EN: No role assigned -->
   <NoRoleAssigned>ไม่ได้รับมอบหมายบทบาท</NoRoleAssigned>
+  <!-- EN: Children cannot take on roles -->
+  <ChildNoRoleAssigned>TODO</ChildNoRoleAssigned>
+  <!-- EN: Remove {0} role -->
+  <RemoveRole>TODO</RemoveRole>
   <!-- EN: You're about to assign the role of {ROLE_labelDef} to {PAWN_labelShort}. -->
   <ChooseRoleConfirmAssign>คุณกำลังจะมอบหมายบทบาทของ {ROLE_labelDef} ให้กับ {PAWN_labelShort}</ChooseRoleConfirmAssign>
   <!-- EN: Are you sure? -->
@@ -57,6 +88,8 @@
   <ChooseRoleHint>บางครั้งอาจเป็นการดีกว่าถ้าคุณรอจนกว่าอาณานิคมของคุณจะได้รับการจัดตั้งขึ้นก่อนที่คุณจะกำหนดบทบาท</ChooseRoleHint>
   <!-- EN: Unlocked by -->
   <UnlockedByMeme>ปลดล็อคโดย</UnlockedByMeme>
+  <!-- EN: Origin -->
+  <Origin>TODO</Origin>
   <!-- EN: Unlocked roles -->
   <MemeUnlocksRoles>ปลดล็อคบทบาท</MemeUnlocksRoles>
   <!-- EN: Unlocked rituals -->
@@ -67,6 +100,8 @@
   <YourLeaderTradeBonus>โบนัสผู้นำ</YourLeaderTradeBonus>
   <!-- EN: The meme {MEME} prevents adding apparel requirements to roles. -->
   <CannotNotAddRoleApparelDueToMeme>TODO</CannotNotAddRoleApparelDueToMeme>
+  <!-- EN: cannot be worn with {0_label} -->
+  <CannotBeWornWith>TODO</CannotBeWornWith>
 
   <!-- EN: Certainty reduction -->
   <AbilityIdeoConvertBreakdownLabel>TODO</AbilityIdeoConvertBreakdownLabel>
@@ -80,6 +115,8 @@
   <AbilityIdeoConvertBreakdownRole>TODO</AbilityIdeoConvertBreakdownRole>
   <!-- EN: Trait {TRAIT} -->
   <AbilityIdeoConvertBreakdownTrait>TODO</AbilityIdeoConvertBreakdownTrait>
+  <!-- EN: Precept {PRECEPT} -->
+  <AbilityIdeoConvertBreakdownPercept>TODO</AbilityIdeoConvertBreakdownPercept>
   <!-- EN: {RELICCOUNT} installed relics on map -->
   <AbilityIdeoConvertBreakdownRelic>TODO</AbilityIdeoConvertBreakdownRelic>
   <!-- EN: {PAWN_labelShort}'s social skill -->
@@ -94,6 +131,31 @@
   <!-- EN: {PAWN_labelShort} was already counselled recently. -->
   <AbilityCantApplyAlreadyCounselled>TODO</AbilityCantApplyAlreadyCounselled>
 
+  <!-- EN: Reform... -->
+  <ReformIdeo>TODO</ReformIdeo>
+  <!-- EN: Reform ideoligion -->
+  <ReformIdeoligion>TODO</ReformIdeoligion>
+  <!-- EN: Reform your ideoligion by changing its structure, memes or style. -->
+  <ReformIdeoligionDesc>TODO</ReformIdeoligionDesc>
+  <!-- EN: Change styles -->
+  <ReformIdeoChangeStyles>TODO</ReformIdeoChangeStyles>
+  <!-- EN: Add or remove a meme -->
+  <ReformIdeoAddOrRemoveMeme>TODO</ReformIdeoAddOrRemoveMeme>
+  <!-- EN: Add a meme -->
+  <ReformIdeoAddMeme>TODO</ReformIdeoAddMeme>
+  <!-- EN: Choose one -->
+  <ReformIdeoChooseOneChange>TODO</ReformIdeoChooseOneChange>
+  <!-- EN: Change structure -->
+  <ReformIdeoChangeStructure>TODO</ReformIdeoChangeStructure>
+  <!-- EN: Change any of the following -->
+  <ReformIdeoChangeAny>TODO</ReformIdeoChangeAny>
+  <!-- EN: The relic {0} will not be venerated by your colonists after reforming this ideoligion. Since the quest '{0}' is searching for this relic, it will be deactivated. -->
+  <ReformIdeoRelicHuntQuestEnd>TODO</ReformIdeoRelicHuntQuestEnd>
+  <!-- EN: The ritual {0} is in progress and will be cancelled. -->
+  <ReformIdeoCancelRituals>TODO</ReformIdeoCancelRituals>
+  <!-- EN: Do you wish to continue? -->
+  <ReformIdeoContinue>TODO</ReformIdeoContinue>
+
   <!-- Slavery -->
   <!-- EN: Slave -->
   <CannotAssignBedToSlave>ทาส</CannotAssignBedToSlave>
@@ -101,17 +163,15 @@
   <CannotAssignBedToColonist>อาณานิคม</CannotAssignBedToColonist>
   <!-- EN: Any slave -->
   <AnySlave>TODO</AnySlave>
-  <!-- EN: Negotiator will not sell people into slavery. -->
+  <!-- EN: {0_nameDef} refuses to sell people into slavery according to {0_possessive} beliefs. -->
   <NegotiatorWillNotTradeSlaves>นักเจรจาจะไม่ขายคนให้เป็นทาส</NegotiatorWillNotTradeSlaves>
-  <!-- EN: The negotiator, {0_nameDef}, will not people into slavery due to {0_possessive} belief in {1}.\n\nNote that {0_nameDef} is willing to ransom someone back to their own faction, but isn't willing to sell someone to a different faction. -->
+  <!-- EN: The negotiator, {0_nameDef}, will not people into slavery due to {0_possessive} belief in {1}.\n\nNote that {0_nameDef} is willing to ransom someone back to {0_possessive} own faction, but isn't willing to sell someone to a different faction. -->
   <NegotiatorWillNotTradeSlavesTip>ผู้เจรจา {0_nameDef} จะไม่ยอมให้คนตกเป็นทาสเนื่องจากความเชื่อ {0_possessive} ใน {1}\n\nโปรดทราบว่า {0_nameDef} เต็มใจที่จะเรียกใครซักคนกลับคืนสู่ฝ่ายของตน แต่ไม่ยอมขายใคร ไปยังอีกฝ่ายหนึ่ง</NegotiatorWillNotTradeSlavesTip>
 
   <!-- EN: Last human meat -->
   <LastHumanMeat>เนื้อมนุษย์ตัวสุดท้าย</LastHumanMeat>
   <!-- EN: Because of {PAWN_possessive} belief in {IDEO_name}, {PAWN_nameDef} will become unhappy if {PAWN_pronoun} goes more than {DURATION} days without eating human meat. -->
   <LastHumanMeatDesc>เนื่องจาก {PAWN_possessive} เชื่อมั่นใน {IDEO_name} {PAWN_nameDef} จะไม่มีความสุขหาก {PAWN_pronoun} ไปมากกว่า {DURATION} วันโดยไม่กินเนื้อมนุษย์</LastHumanMeatDesc>
-  <!-- EN: Last large animal slaughter -->
-  <LastAnimalSlaughter>TODO</LastAnimalSlaughter>
 
   <!-- EN: Executing {PAWN_labelShort} will negatively affect relations with {FACTION_name}. -->
   <ExectueNeutralFactionSlave>การดำเนินการ {PAWN_labelShort} จะส่งผลเสียต่อความสัมพันธ์กับ {FACTION_name}</ExectueNeutralFactionSlave>
@@ -124,8 +184,6 @@
   <!-- Style -->
   <!-- EN: Style -->
   <StylePawn>สไตล์</StylePawn>
-  <!-- EN: Cancel -->
-  <Cancel>ยกเลิก</Cancel>
   <!-- EN: hair -->
   <Hair>ผม</Hair>
   <!-- EN: beard -->
@@ -146,8 +204,12 @@
   <PawnUnhappyWithStyleItems>{PAWN_nameDef} จะไม่พอใจกับสิ่งต่อไปนี้</PawnUnhappyWithStyleItems>
   <!-- EN: Style categories affect the appearance of some buildings, apparel and weapons made by {IDEO_memberNamePlural}. If more than one category affects the same thing, the left-most one applies. -->
   <StyleCategoryDescription>TODO</StyleCategoryDescription>
+  <!-- EN: Style categories affect the appearance of some buildings, apparel and weapons made by your colony. If more than one category affects the same thing, the left-most one applies. -->
+  <StyleCategoryDescriptionAbstract>TODO</StyleCategoryDescriptionAbstract>
   <!-- EN: {IDEO_memberNamePlural} will be happy if they notice buildings, floors, and art matching this style. -->
   <StyleCategoryDescStyleDominance>TODO</StyleCategoryDescStyleDominance>
+  <!-- EN: Ideoligion members will be happy if they notice buildings, floors, and art matching this style. -->
+  <StyleCategoryDescStyleDominanceAbstract>TODO</StyleCategoryDescStyleDominanceAbstract>
   <!-- EN: {0} style category affects -->
   <StyleCategoryDetails>TODO</StyleCategoryDetails>
   <!-- EN: Overriden by {0} -->
@@ -180,10 +242,6 @@
   <EditAppearanceItems>แก้ไขรูปลักษณ์</EditAppearanceItems>
   <!-- EN: {0} in use -->
   <NumAvailable>{0} ใช้งานอยู่</NumAvailable>
-  <!-- EN: Expand all -->
-  <ExpandAllCategories>ขยายทั้งหมด</ExpandAllCategories>
-  <!-- EN: Collapse all -->
-  <CollapseAllCategories>ยุบทั้งหมด</CollapseAllCategories>
   <!-- EN: Resets all style items to their default values. -->
   <ResetButtonDesc>รีเซ็ตรายการสไตล์ทั้งหมดกลับเป็นค่าเริ่มต้น</ResetButtonDesc>
 
@@ -194,8 +252,10 @@
   <ReLoadShuttle>TODO</ReLoadShuttle>
 
   <!-- Medical settings -->
-  <!-- EN: Enslaved colonist -->
-  <MedGroupEnslavedColonist>อาณานิคมทาส</MedGroupEnslavedColonist>
+  <!-- EN: Slaves -->
+  <MedGroupSlaves>TODO</MedGroupSlaves>
+  <!-- EN: Enslaved members of your colony. -->
+  <MedGroupSlavesDesc>TODO</MedGroupSlavesDesc>
 
   <!-- Dryad upgrades -->
   <!-- EN: Choose dryad caste -->
@@ -228,6 +288,18 @@
   <ChoosePeopleDesc>เลือกได้สูงสุด {0} คน</ChoosePeopleDesc>
   <!-- EN: If you only select slaves, you will play them as colonists in the next colony. -->
   <ChooseOnlySlavesInfo>หากคุณเลือกเฉพาะทาส คุณจะเล่นเป็นอาณานิคมในอาณานิคมถัดไป</ChooseOnlySlavesInfo>
+  <!-- EN: Confirm decisions -->
+  <ConfirmDecisionsTitle>TODO</ConfirmDecisionsTitle>
+  <!-- EN: The hibernating starship reported by the AI (*Name)Charlon Whitestone(/Name) will fly away by the time the new colony is established. It will no longer be possible to escape the planet by traveling to this ship. -->
+  <ShipEscapeWillEndDescription>TODO</ShipEscapeWillEndDescription>
+  <!-- EN: No relic was chosen to be brought to the new colony. -->
+  <ArchonexusRelicNotChosen>TODO</ArchonexusRelicNotChosen>
+  <!-- EN: {0} out of a possible {1} items were selected to be brought to the new colony. -->
+  <ArchonexusItemsNotChosen>TODO</ArchonexusItemsNotChosen>
+  <!-- EN: The colony's purchasers will only allow you to take one relic. Any other relics will be left behind (even if equipped by a colonist), including: -->
+  <RemoveEquippedRelicsDescription>TODO</RemoveEquippedRelicsDescription>
+  <!-- EN: Would you like to proceed? Past this point, there's no going back. -->
+  <WantToProceed>TODO</WantToProceed>
   <!-- EN: Convert -->
   <ConvertToPlayerIdeoligion>TODO</ConvertToPlayerIdeoligion>
   <!-- EN: Revert -->
@@ -236,11 +308,33 @@
   <ExistingFollowerOfPlayerIdeoligion>ผู้ติดตามที่มีอยู่</ExistingFollowerOfPlayerIdeoligion>
   <!-- EN: You are abandoning a site that contains archotech structures which you have not yet fully studied.\n\nYou will be able to resettle here later, but your colony will be wiped away. -->
   <AbandonArchotechStructuresWarningDialog>TODO</AbandonArchotechStructuresWarningDialog>
+  <!-- EN: {0} quantity that can be brought to the new colony.\n\nThe maximum allowed quantity is: {1} -->
+  <ItemQuantityTooltip>TODO</ItemQuantityTooltip>
+  <!-- EN: Your colony was sold. Its purchasers are ready for you to choose where to land next. -->
+  <SoldColonyDescription>TODO</SoldColonyDescription>
 
-  <!-- EN: Hacking this {0} will alert enemies and cause them to attack. Do really want to hack {0}? -->
-  <ConfirmHackEnenyTerminal>การแฮ็ก {0} นี้จะแจ้งเตือนศัตรูและทำให้พวกเขาโจมตี ต้องการแฮ็ค {0} จริงๆ ?</ConfirmHackEnenyTerminal>
+  <!-- EN: Hacking this {0} will alert enemies and cause them to attack. Do you really want to hack {0}? -->
+  <ConfirmHackEnemyTerminal>TODO</ConfirmHackEnemyTerminal>
 
   <!-- EN: Relics -->
   <RelicsSection>พระธาตุ</RelicsSection>
+
+  <!-- Food restrictions -->
+  <!-- EN: Vegetarian -->
+  <FoodRestrictionVegetarian>TODO</FoodRestrictionVegetarian>
+  <!-- EN: Carnivore -->
+  <FoodRestrictionCarnivore>TODO</FoodRestrictionCarnivore>
+  <!-- EN: Cannibal -->
+  <FoodRestrictionCannibal>TODO</FoodRestrictionCannibal>
+  <!-- EN: Insect meat -->
+  <FoodRestrictionInsectMeat>TODO</FoodRestrictionInsectMeat>
+
+  <!-- EN: Styles in use -->
+  <StylesInUse>TODO</StylesInUse>
+  <!-- EN: Add a style. -->
+  <StyleCategoryAddDesc>TODO</StyleCategoryAddDesc>
+  <!-- UNUSED -->
+  <MedGroupEnslavedColonist>อาณานิคมทาส</MedGroupEnslavedColonist>
+  <ConfirmHackEnenyTerminal>การแฮ็ก {0} นี้จะแจ้งเตือนศัตรูและทำให้พวกเขาโจมตี ต้องการแฮ็ค {0} จริงๆ ?</ConfirmHackEnenyTerminal>
 
 </LanguageData>

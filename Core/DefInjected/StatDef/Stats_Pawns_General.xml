@@ -6,6 +6,9 @@
   <!-- EN: A multiplier on the learning rate for animals skill. -->
   <AnimalsLearningFactor.description>ตัวคูณอัตราการเรียนรู้ทักษะสัตว์</AnimalsLearningFactor.description>
   
+  <!-- EN: bed hunger rate multiplier -->
+  <BedHungerRateFactor.label>TODO</BedHungerRateFactor.label>
+  
   <!-- EN: caravan riding speed -->
   <CaravanRidingSpeedFactor.label>ความเร็วในการขี่คาราวาน</CaravanRidingSpeedFactor.label>
   <!-- EN: The multiplier applied to a person's movement speed when they ride this animal as part of a caravan. Animals can only be ridden in caravans. -->
@@ -16,25 +19,44 @@
   <!-- EN: The amount of stuff this creature can carry in its hands, mouth, or other manipulators.\n\nThis is separate from the ability to carry cargo on long cross-world trips. -->
   <CarryingCapacity.description>ปริมาณสิ่งของที่สิ่งมีชีวิตนี้สามารถขนได้ ในมือ ปาก หรืออวัยวะใช้งานอื่นๆ ค่านี้แยกกับความสามารถในการขนของ เมื่อเดินทางข้ามโลก</CarryingCapacity.description>
   
-  <!-- EN: Maximum comfortable temperature -->
+  <!-- EN: max comfortable temperature -->
   <ComfyTemperatureMax.label>อุณหภูมิสูงสุดที่สบายตัว</ComfyTemperatureMax.label>
   <!-- EN: Above this temperature, characters will be unhappy.\n\nSignificantly above this temperature, they will develop heatstroke and eventually die. -->
   <ComfyTemperatureMax.description>ในอุณภูมิสูงกว่านี้ ตัวละครจะรู้สึกไม่ยินดี หากอุณภูมิสูงกว่านี้มากๆ ตัวละครอาจเป็นลมแดด และเสียชีวิตในที่สุด</ComfyTemperatureMax.description>
   
-  <!-- EN: Minimum comfortable temperature -->
+  <!-- EN: min comfortable temperature -->
   <ComfyTemperatureMin.label>อุณหภูมิต่ำสุดที่สบายตัว</ComfyTemperatureMin.label>
   <!-- EN: Below this temperature, characters will be unhappy.\n\nSignificantly below this temperature, they will develop hypothermia and frostbite and eventually die. -->
   <ComfyTemperatureMin.description>ในอุณภูมิต่ำกว่านี้ ตัวละครจะรู้สึกไม่ยินดี หากอุณภูมิต่ำกว่านี้มากๆ ตัวละครอาจเกิดภาวะตัวเย็นเกิน น้ำแข็งกัด และเสียชีวิตในที่สุด</ComfyTemperatureMin.description>
+  
+  <!-- EN: crawl speed -->
+  <CrawlSpeed.label>TODO</CrawlSpeed.label>
+  <!-- EN: Speed of crawling in cells per second. -->
+  <CrawlSpeed.description>TODO</CrawlSpeed.description>
+  <!-- EN: {0} c/s -->
+  <CrawlSpeed.formatString>TODO</CrawlSpeed.formatString>
   
   <!-- EN: eating speed -->
   <EatingSpeed.label>ความเร็วกินอาหาร</EatingSpeed.label>
   <!-- EN: A multiplier on eating speed. -->
   <EatingSpeed.description>ตัวคูณต่อความเร็วในการกิน</EatingSpeed.description>
   
+  <!-- EN: EMP resistance -->
+  <EMPResistance.label>TODO</EMPResistance.label>
+  <!-- EN: This mechanoid has special shielding and shock-dissipation filaments that reduce the effect of EMP damage by this percentage. This reduces the duration of stuns caused by EMP. -->
+  <EMPResistance.description>TODO</EMPResistance.description>
+  
   <!-- EN: filth rate -->
   <FilthRate.label>อัตราความสกปรก</FilthRate.label>
   <!-- EN: How much filth this creature produces.\n\nIt's best to keep filth-producing animals outdoors or on straw matting where their filth won't be a problem. -->
   <FilthRate.description>สิ่งมีชีวิตนี้สร้างสิ่งสกปรกได้มากเพียงใด\n\nควรเก็บสัตว์ที่ผลิตสิ่งสกปรกไว้กลางแจ้งหรือบนเสื่อฟาง โดยที่ความสกปรกของพวกมันจะไม่เป็นปัญหา</FilthRate.description>
+  
+  <!-- EN: flight cooldown -->
+  <FlightCooldown.label>TODO</FlightCooldown.label>
+  <!-- EN: The rest time needed before this creature can fly again. -->
+  <FlightCooldown.description>TODO</FlightCooldown.description>
+  <!-- EN: {0}s -->
+  <FlightCooldown.formatString>TODO</FlightCooldown.formatString>
   
   <!-- EN: foraged food amount -->
   <ForagedNutritionPerDay.label>ออกหาอาหารได้</ForagedNutritionPerDay.label>
@@ -46,9 +68,8 @@
   <!-- EN: A multiplier on the learning rate for all skills. -->
   <GlobalLearningFactor.description>ตัวคูณต่ออัตราการเรียนรู้ทักษะทั้งหมด</GlobalLearningFactor.description>
   
-  <!-- EN: hunger rate multiplier -->
+  <!-- UNUSED -->
   <HungerRateMultiplier.label>คูณอัตตราความหิว</HungerRateMultiplier.label>
-  <!-- EN: A multiplier on how quickly a creature becomes hungry. -->
   <HungerRateMultiplier.description>ตัวคูณต่อว่าเร็วขนาดไหนที่สิ่งมีชีวิตจะเริ่มหิว</HungerRateMultiplier.description>
   
   <!-- EN: immunity gain speed -->
@@ -61,15 +82,46 @@
   <!-- EN: The multiplier applied to a person's injury healing rate. -->
   <InjuryHealingFactor.description>ตัวคูณนำไปใช้กับอัตราการรักษาอาการบาดเจ็บของบุคคล</InjuryHealingFactor.description>
   
+  <!-- EN: recreation fall rate -->
+  <JoyFallRateFactor.label>TODO</JoyFallRateFactor.label>
+  <!-- EN: A multiplier on the speed that a person's recreation need falls. -->
+  <JoyFallRateFactor.description>TODO</JoyFallRateFactor.description>
+  
   <!-- EN: leather amount -->
   <LeatherAmount.label>ปริมาณหนัง</LeatherAmount.label>
-  <!-- EN: The amount of leather yielded when butchering this creature. -->
+  <!-- EN: The amount of leather yielded when butchering this creature. This value is reduced if the creature is not slaughtered cleanly, or if it is wounded when killed. -->
   <LeatherAmount.description>จำนวนหนังที่ได้ เมื่อแล่เนื้อสิ่งมีชีวิตนี้</LeatherAmount.description>
+  
+  <!-- EN: lifespan factor -->
+  <LifespanFactor.label>TODO</LifespanFactor.label>
+  <!-- EN: Lifespan factor alters the effective lifespan of a creature by shortening or lengthening the time until they develop age-related diseases. A lifespan factor over 100% delays disease onset and increases overall lifespan, while a lifespan factor under 100% speeds up disease onset and reduces lifespan. -->
+  <LifespanFactor.description>TODO</LifespanFactor.description>
+  
+  <!-- EN: max flight time -->
+  <MaxFlightTime.label>TODO</MaxFlightTime.label>
+  <!-- EN: The maximum amount of time this creature can stay in flight before landing. -->
+  <MaxFlightTime.description>TODO</MaxFlightTime.description>
+  <!-- EN: {0}s -->
+  <MaxFlightTime.formatString>TODO</MaxFlightTime.formatString>
+  
+  <!-- EN: max nutrition -->
+  <MaxNutrition.label>TODO</MaxNutrition.label>
+  <!-- EN: The amount of nutrition needed to completely fill this creature's stomach. -->
+  <MaxNutrition.description>TODO</MaxNutrition.description>
   
   <!-- EN: meat amount -->
   <MeatAmount.label>ปริมาณเนื้อ</MeatAmount.label>
-  <!-- EN: The amount of meat yielded when butchering this creature. -->
+  <!-- EN: The amount of meat yielded when butchering this creature. This value is reduced if the creature is not slaughtered cleanly, or if it is wounded when killed. -->
   <MeatAmount.description>จำนวนเนื้อที่ได้ เมื่อแล่เนื้อสิ่งมีชีวิตนี้</MeatAmount.description>
+  
+  <!-- EN: meditation psyfocus gain -->
+  <MeditationFocusGain.label>TODO</MeditationFocusGain.label>
+  <!-- EN: The amount of psyfocus a person gains per day of meditation, ignoring bonuses from focus objects. -->
+  <MeditationFocusGain.description>TODO</MeditationFocusGain.description>
+  <!-- EN: {0} / day -->
+  <MeditationFocusGain.formatString>TODO</MeditationFocusGain.formatString>
+  <!-- EN: {0} / day -->
+  <MeditationFocusGain.formatStringUnfinalized>TODO</MeditationFocusGain.formatStringUnfinalized>
   
   <!-- EN: mental break threshold -->
   <MentalBreakThreshold.label>เส้นแบ่งสติแตก</MentalBreakThreshold.label>
@@ -93,19 +145,50 @@
   <!-- EN: The pain level at which this creature is downed from pain. -->
   <PainShockThreshold.description>ค่าระดับความเจ็บปวดที่ทำให้สิ่งมีชีวิตนี้ล้มหมดสภาพ</PainShockThreshold.description>
   
+  <!-- EN: neural heat limit -->
+  <PsychicEntropyMax.label>TODO</PsychicEntropyMax.label>
+  <!-- EN: The maximum amount of neural heat individual can tolerate safely. -->
+  <PsychicEntropyMax.description>TODO</PsychicEntropyMax.description>
+  
+  <!-- EN: neural heat recovery rate -->
+  <PsychicEntropyRecoveryRate.label>TODO</PsychicEntropyRecoveryRate.label>
+  <!-- EN: The rate at which this person reduces neural heat. -->
+  <PsychicEntropyRecoveryRate.description>TODO</PsychicEntropyRecoveryRate.description>
+  <!-- EN: {0}/s -->
+  <PsychicEntropyRecoveryRate.formatString>TODO</PsychicEntropyRecoveryRate.formatString>
+  
   <!-- EN: psychic sensitivity -->
   <PsychicSensitivity.label>ความไวต่อพลังจิต</PsychicSensitivity.label>
   <!-- EN: More sensitive people suffer more from negative psychic effects, and benefit more from positive ones. Higher psychic sensitivity also increases neural heat limit. -->
   <PsychicSensitivity.description>ตัวคูณต่อผลกระทบจากปรากฏการทางจิตที่ส่งผลกับบุคคลนี้ ยิ่งมีสัมผัสไว ยิ่งได้รับผลกระทบมาก ทั้งได้ผลเสียมากกว่าปกติจากพลังจิตทางลบ และได้ผลดีมากกว่าปกติจากพลังจิตทางบวก</PsychicSensitivity.description>
+  
+  <!-- EN: sleep fall rate -->
+  <RestFallRateFactor.label>TODO</RestFallRateFactor.label>
+  <!-- EN: A multiplier on the speed that a person's sleep need falls. -->
+  <RestFallRateFactor.description>TODO</RestFallRateFactor.description>
   
   <!-- EN: rest rate multiplier -->
   <RestRateMultiplier.label>คูณอัตราการพักผ่อน</RestRateMultiplier.label>
   <!-- EN: A multiplier on how quickly a creature rests while sleeping. -->
   <RestRateMultiplier.description>ตัวคูณต่อว่าเร็วขนาดไหนที่สิ่งมีชีวิตนี้ได้พัก เมื่อนอนหลับ</RestRateMultiplier.description>
   
-  <!-- EN: toxic sensitivity -->
+  <!-- EN: toxic environment resistance -->
+  <ToxicEnvironmentResistance.label>TODO</ToxicEnvironmentResistance.label>
+  <!-- EN: How resistant this creature is to the effects of environmental toxins. This protects against tox gas, rot stink, toxic fallout, and polluted terrain, but not against direct attacks with venom or injected poison. When this value is higher, exposure to pollution produces proportionally less toxic buildup in the body. -->
+  <ToxicEnvironmentResistance.description>TODO</ToxicEnvironmentResistance.description>
+  
+  <!-- EN: toxic resistance -->
+  <ToxicResistance.label>TODO</ToxicResistance.label>
+  <!-- EN: How well this creature resists toxic buildup. -->
+  <ToxicResistance.description>TODO</ToxicResistance.description>
+  
+  <!-- UNUSED -->
   <ToxicSensitivity.label>ความไวต่อพิษ</ToxicSensitivity.label>
-  <!-- EN: Multiplier on the impact of toxic buildup on this creature. -->
   <ToxicSensitivity.description>ตัวคูณต่อผลกระทบที่สารพิษสะสมในร่างกายของสิ่งมีชีวิตนี้</ToxicSensitivity.description>
+  
+  <!-- EN: wildness -->
+  <Wildness.label>TODO</Wildness.label>
+  <!-- EN: Wilder creatures are naturally more difficult to tame, train, and handle. -->
+  <Wildness.description>TODO</Wildness.description>
   
 </LanguageData>

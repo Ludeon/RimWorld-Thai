@@ -14,6 +14,9 @@
   <BeatFire.reportString>กำลังตีไฟให้ดับ</BeatFire.reportString>
   
   <!-- EN: Doing something. -->
+  <Carried.reportString>TODO</Carried.reportString>
+  
+  <!-- EN: Doing something. -->
   <CastAbilityOnThing.reportString>ทำอะไรบางอย่าง</CastAbilityOnThing.reportString>
   
   <!-- EN: Doing something. -->
@@ -35,10 +38,19 @@
   <ClearSnow.reportString>กำลังกวาดหิมะ</ClearSnow.reportString>
   
   <!-- EN: delivering TargetA. -->
+  <DeliverToBed.reportString>TODO</DeliverToBed.reportString>
+  
+  <!-- EN: delivering TargetA. -->
   <DeliverToCell.reportString>ส่งมอบ TargetA</DeliverToCell.reportString>
+  
+  <!-- EN: dismissing trader. -->
+  <DismissTrader.reportString>TODO</DismissTrader.reportString>
   
   <!-- EN: dropping TargetA. -->
   <DropEquipment.reportString>กำลังจะทิ้ง TargetA</DropEquipment.reportString>
+  
+  <!-- EN: Ejecting fuel from TargetA. -->
+  <EjectFuel.reportString>TODO</EjectFuel.reportString>
   
   <!-- EN: emptying TargetA. -->
   <EmptyThingContainer.reportString>กำลังเท TarjetA</EmptyThingContainer.reportString>
@@ -47,10 +59,16 @@
   <EnterCryptosleepCasket.reportString>กำลังเข้าโลงคริปโตสลีป</EnterCryptosleepCasket.reportString>
   
   <!-- EN: entering TargetA. -->
+  <EnterPortal.reportString>TODO</EnterPortal.reportString>
+  
+  <!-- EN: entering TargetA. -->
   <EnterTransporter.reportString>กำลังเข้า TargetA</EnterTransporter.reportString>
   
   <!-- EN: equipping TargetA. -->
   <Equip.reportString>กำลังสวมใส่ TargetA</Equip.reportString>
+  
+  <!-- EN: extinguishing fires nearby. -->
+  <ExtinguishFiresNearby.reportString>TODO</ExtinguishFiresNearby.reportString>
   
   <!-- EN: extinguishing self. -->
   <ExtinguishSelf.reportString>กำลังดับเพลิงบนตนเอง</ExtinguishSelf.reportString>
@@ -76,6 +94,9 @@
   <!-- EN: following TargetA. -->
   <FollowRoper.reportString>กำลังติดตาม TargetA</FollowRoper.reportString>
   
+  <!-- EN: making TargetA wear TargetB. -->
+  <ForceTargetWear.reportString>TODO</ForceTargetWear.reportString>
+  
   <!-- EN: taking TargetA. -->
   <GiveToPackAnimal.reportString>กำลังเลือก TargetA.</GiveToPackAnimal.reportString>
   
@@ -95,7 +116,13 @@
   <HaulCorpseToPublicPlace.reportString>ลากกำลังขน TargetA</HaulCorpseToPublicPlace.reportString>
   
   <!-- EN: hauling TargetA. -->
+  <HaulToPortal.reportString>TODO</HaulToPortal.reportString>
+  
+  <!-- EN: hauling TargetA. -->
   <HaulToTransporter.reportString>ลากกำลังขน TargetA</HaulToTransporter.reportString>
+  
+  <!-- EN: idling. -->
+  <IdleWhileDespawned.reportString>TODO</IdleWhileDespawned.reportString>
   
   <!-- EN: igniting TargetA. -->
   <Ignite.reportString>กำลังจุดไฟ TargetA.</Ignite.reportString>
@@ -106,8 +133,14 @@
   <!-- EN: consuming TargetA. -->
   <Ingest.reportString>กำลังรับประทาน TargetA</Ingest.reportString>
   
+  <!-- EN: installing TargetB in TargetA. -->
+  <InstallImplant.reportString>TODO</InstallImplant.reportString>
+  
   <!-- EN: insulting TargetA. -->
   <Insult.reportString>สบประมาท TargetA</Insult.reportString>
+  
+  <!-- EN: activating TargetA. -->
+  <InteractThing.reportString>TODO</InteractThing.reportString>
   
   <!-- EN: lying down. -->
   <LayDown.reportString>กำลังนอนเล่น</LayDown.reportString>
@@ -129,6 +162,12 @@
   
   <!-- EN: opening TargetA. -->
   <Open.reportString>กำลังเปิด TargetA</Open.reportString>
+  
+  <!-- EN: picking up TargetA. -->
+  <PickupToHold.reportString>TODO</PickupToHold.reportString>
+  
+  <!-- EN: reading TargetA -->
+  <Reading.reportString>TODO</Reading.reportString>
   
   <!-- EN: rearming TargetA. -->
   <RearmTurret.reportString>กำลังตั้ง TargetA ใหม่</RearmTurret.reportString>
@@ -154,6 +193,9 @@
   <!-- EN: fighting with TargetA. -->
   <SocialFight.reportString>กำลังต่อสู้กับ TargetA</SocialFight.reportString>
   
+  <!-- EN: staring. -->
+  <StandAndStare.reportString>TODO</StandAndStare.reportString>
+  
   <!-- EN: stripping TargetA. -->
   <Strip.reportString>กำลังแก้ผ้า TargetA</Strip.reportString>
   
@@ -163,14 +205,17 @@
   <!-- EN: taking TargetA to inventory. -->
   <TakeCountToInventory.reportString>กำลังไปหยิบ TargetA</TakeCountToInventory.reportString>
   
+  <!-- EN: grabbing TargetA from TargetB. -->
+  <TakeFromOtherInventory.reportString>TODO</TakeFromOtherInventory.reportString>
+  
   <!-- EN: taking TargetA to inventory. -->
   <TakeInventory.reportString>กำลังไปหยิบ TargetA</TakeInventory.reportString>
   
   <!-- EN: trading with TargetA. -->
   <TradeWithPawn.reportString>กำลังซื้อขายแลกเปลื่ยนกับ TargetA.</TradeWithPawn.reportString>
   
-  <!-- EN: triggering firefoam popper. -->
-  <TriggerFirefoamPopper.reportString>ไปกระตุ้นให้เครื่องดับเพลิงอัตโนมัติทำงาน</TriggerFirefoamPopper.reportString>
+  <!-- EN: triggering TargetA. -->
+  <TriggerObject.reportString>ไปกระตุ้นให้เครื่องดับเพลิงอัตโนมัติทำงาน</TriggerObject.reportString>
   
   <!-- EN: unloading TargetA. -->
   <UnloadInventory.reportString>นำของออกจาก TargetA</UnloadInventory.reportString>
@@ -193,11 +238,20 @@
   <!-- EN: Doing something. -->
   <UseVerbOnThingStatic.reportString>ทำอะไรบางอย่าง</UseVerbOnThingStatic.reportString>
   
+  <!-- EN: Doing something. -->
+  <UseVerbOnThingStaticReserve.reportString>TODO</UseVerbOnThingStaticReserve.reportString>
+  
   <!-- EN: vomiting. -->
   <Vomit.reportString>กำลังอาเจียน</Vomit.reportString>
   
   <!-- EN: standing. -->
   <Wait.reportString>กำลังยืนรอ</Wait.reportString>
+  
+  <!-- EN: sleeping. -->
+  <Wait_Asleep.reportString>TODO</Wait_Asleep.reportString>
+  
+  <!-- EN: sleeping. -->
+  <Wait_AsleepDormancy.reportString>TODO</Wait_AsleepDormancy.reportString>
   
   <!-- EN: watching for targets. -->
   <Wait_Combat.reportString>กำลังรอเป้าหมาย</Wait_Combat.reportString>

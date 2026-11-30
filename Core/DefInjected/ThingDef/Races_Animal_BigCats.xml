@@ -7,8 +7,12 @@
   <Cougar.description>TODO</Cougar.description>
   <!-- EN: left claw -->
   <Cougar.tools.left_claw.label>กรงเล็บซ้าย</Cougar.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Cougar.tools.left_claw.labelNoLocation>TODO</Cougar.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Cougar.tools.right_claw.label>กรงเล็บขวา</Cougar.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Cougar.tools.right_claw.labelNoLocation>TODO</Cougar.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Cougar.tools.head.label>หัว</Cougar.tools.head.label>
   
@@ -18,8 +22,12 @@
   <Lynx.description>TODO</Lynx.description>
   <!-- EN: left claw -->
   <Lynx.tools.left_claw.label>กรงเล็บซ้าย</Lynx.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Lynx.tools.left_claw.labelNoLocation>TODO</Lynx.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Lynx.tools.right_claw.label>กรงเล็บขวา</Lynx.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Lynx.tools.right_claw.labelNoLocation>TODO</Lynx.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Lynx.tools.head.label>หัว</Lynx.tools.head.label>
   
@@ -29,8 +37,12 @@
   <Panther.description>TODO</Panther.description>
   <!-- EN: left claw -->
   <Panther.tools.left_claw.label>กรงเล็บซ้าย</Panther.tools.left_claw.label>
+  <!-- EN: claw -->
+  <Panther.tools.left_claw.labelNoLocation>TODO</Panther.tools.left_claw.labelNoLocation>
   <!-- EN: right claw -->
   <Panther.tools.right_claw.label>กรงเล็บขวา</Panther.tools.right_claw.label>
+  <!-- EN: claw -->
+  <Panther.tools.right_claw.labelNoLocation>TODO</Panther.tools.right_claw.labelNoLocation>
   <!-- EN: head -->
   <Panther.tools.head.label>หัว</Panther.tools.head.label>
   

@@ -1,57 +1,99 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
+  <!-- Main menu-->
   <!-- EN: A story generator by Tynan Sylvester -->
   <MainPageCredit>เกมจำลองอาณานิคมโดย Tynan Sylvester</MainPageCredit>
 
-  <!-- EN: Developers -->
+  <!-- Credits -->
+  <!-- EN: Design -->
+  <Credits_Design>TODO</Credits_Design>
+  <!-- EN: Engineering -->
   <Credits_Developers>Developers</Credits_Developers>
   <!-- EN: Audio -->
   <Credit_MusicAndSound>Audio</Credit_MusicAndSound>
-  <!-- EN: Code -->
-  <Credit_Code>Code</Credit_Code>
   <!-- EN: Art -->
   <Credit_GameArt>Art</Credit_GameArt>
-  <!-- EN: Menu art -->
-  <Credit_MenuArt>Menu art</Credit_MenuArt>
-  <!-- EN: Additional code -->
-  <Credit_AdditionalCode>Additional code</Credit_AdditionalCode>
-  
+  <!-- EN: Testers -->
+  <Credit_Testers>TODO</Credit_Testers>
   <!-- EN: Additional development -->
   <Credits_AdditionalDevelopment>Additional development</Credits_AdditionalDevelopment>
-
   <!-- EN: Special thanks -->
   <Credit_SpecialThanks>Special thanks</Credit_SpecialThanks>
 
-  <!-- EN: Community volunteers -->
-  <Credits_TitleCommunity>Community volunteers</Credits_TitleCommunity>
-  <!-- EN: Community testers -->
+  <!-- EN: Volunteer testers -->
   <Credits_TitleTester>Community testers</Credits_TitleTester>
+
   <!-- EN: Mods -->
   <Credits_TitleMods>Mods</Credits_TitleMods>
-  <!-- EN: Mod donor -->
+
+  <!-- EN: {0} ({1}) language -->
+  <Credits_TitleLanguage>{0} language</Credits_TitleLanguage>
+  <!-- EN: Anomaly localization -->
+  <Credits_Localization_Anomaly>TODO</Credits_Localization_Anomaly>
+  <!-- EN: Odyssey localization -->
+  <Credits_Localization_Odyssey>TODO</Credits_Localization_Odyssey>
+  <!-- EN: Lead Localization Project Manager -->
+  <Credits_LeadLocalizationProjectManager>TODO</Credits_LeadLocalizationProjectManager>
+  <!-- EN: Localization Project Manager -->
+  <Credits_LocalizationProjectManager>TODO</Credits_LocalizationProjectManager>
+  <!-- EN: Project Manager -->
+  <Credits_ProjectManager>TODO</Credits_ProjectManager>
+  <!-- EN: Translator -->
+  <Credits_Translator>TODO</Credits_Translator>
+  <!-- EN: Editor -->
+  <Credits_Editor>TODO</Credits_Editor>
+  <!-- EN: French -->
+  <Credits_French>TODO</Credits_French>
+  <!-- EN: Japanese -->
+  <Credits_Japanese>TODO</Credits_Japanese>
+  <!-- EN: Korean -->
+  <Credits_Korean>TODO</Credits_Korean>
+  <!-- EN: Polish -->
+  <Credits_Polish>TODO</Credits_Polish>
+  <!-- EN: Russian -->
+  <Credits_Russian>TODO</Credits_Russian>
+  <!-- EN: Dutch -->
+  <Credits_Dutch>TODO</Credits_Dutch>
+  <!-- EN: Turkish -->
+  <Credits_Turkish>TODO</Credits_Turkish>
+  <!-- EN: Ukrainian -->
+  <Credits_Ukrainian>TODO</Credits_Ukrainian>
+  <!-- EN: Simplified Chinese -->
+  <Credits_ChineseSimplified>TODO</Credits_ChineseSimplified>
+  <!-- EN: Traditional Chinese -->
+  <Credits_ChineseTraditional>TODO</Credits_ChineseTraditional>
+
+  <!-- EN: and many other gracious volunteers! -->
+  <AndOtherVolunteers>TODO</AndOtherVolunteers>
+
+  <!-- Credits - Currently unused -->
+  <!-- EN: Test lead -->
+  <Credit_TestLead>Test lead</Credit_TestLead>
+  <!-- EN: Community donations -->
+  <Credits_TitleCommunity>Community volunteers</Credits_TitleCommunity>
+  <!-- EN: Mod donors -->
   <Credit_ModDonation>Mod donor</Credit_ModDonation>
   <!-- EN: Writing donor -->
   <Credit_WritingDonation>Writing donor</Credit_WritingDonation>
-  <!-- EN: Moderator -->
-  <Credit_Moderator>Moderator</Credit_Moderator>
-  <!-- EN: Wiki master -->
-  <Credit_WikiMaster>Wiki master</Credit_WikiMaster>
-  <!-- EN: Test lead -->
-  <Credit_TestLead>Test lead</Credit_TestLead>
 
-  <!-- EN: {0} language -->
-  <Credits_TitleLanguage>{0} language</Credits_TitleLanguage>
-  <!-- EN: Writer -->
-  <Credit_Writer>Writer</Credit_Writer>
-  <!-- EN: Translator -->
-  <Credit_Translator>Translator</Credit_Translator>
-  <!-- EN: Open source libraries -->
-  <Credit_OpenSourceLibraries>Open source libraries</Credit_OpenSourceLibraries>
-  <!-- EN: Noise generation -->
-  <Credit_NoiseGeneration>Noise generation</Credit_NoiseGeneration>
-
+  <!-- Meta -->
   <!-- EN: Thanks for playing! -->
   <ThanksForPlaying>Thanks for playing!</ThanksForPlaying>
+  <!-- EN: Skip credits -->
+  <SkipCredits>TODO</SkipCredits>
+
+
+
+  <!-- UNUSED -->
+  <Credit_Code>Code</Credit_Code>
+  <Credit_MenuArt>Menu art</Credit_MenuArt>
+  <Credit_AdditionalCode>Additional code</Credit_AdditionalCode>
+  <Credit_Moderator>Moderator</Credit_Moderator>
+  <Credit_WikiMaster>Wiki master</Credit_WikiMaster>
+  <Credit_Writer>Writer</Credit_Writer>
+  <Credit_Translator>Translator</Credit_Translator>
+  <Credit_OpenSourceLibraries>Open source libraries</Credit_OpenSourceLibraries>
+  <Credit_NoiseGeneration>Noise generation</Credit_NoiseGeneration>
 
 </LanguageData>

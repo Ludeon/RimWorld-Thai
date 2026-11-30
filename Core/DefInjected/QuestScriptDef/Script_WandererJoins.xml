@@ -4,12 +4,12 @@
   <!-- EN:
     <li>questDescription-></li>
   -->
-  <WandererJoins.questDescriptionRules.rulesStrings>TODO</WandererJoins.questDescriptionRules.rulesStrings />
+  <WandererJoins.questDescriptionRules.rulesStrings>TODO</WandererJoins.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->Wanderer joins</li>
   -->
   <WandererJoins.questNameRules.rulesStrings>
-      <li>questName->Wanderer เข้าร่วม</li>
+    <li>questName->Wanderer เข้าร่วม</li>
   </WandererJoins.questNameRules.rulesStrings>
-
+  
 </LanguageData>

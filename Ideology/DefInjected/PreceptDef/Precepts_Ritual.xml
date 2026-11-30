@@ -6,6 +6,16 @@
   <!-- EN: A cutter will ritualistically blind a target. The audience will watch as the cutter gives a speech, cuts out both of the target's eyes, and says some closing words. The target will be left bleeding and need immediate medical care. -->
   <BlindingCeremony.description>TODO</BlindingCeremony.description>
   
+  <!-- EN: dance party -->
+  <Classic_DanceParty.label>TODO</Classic_DanceParty.label>
+  <!-- EN: A celebratory gathering for your colonists to have fun. A leader will give an encouraging speech, then everyone will socialize for a while. -->
+  <Classic_DanceParty.description>TODO</Classic_DanceParty.description>
+  
+  <!-- EN: drum party -->
+  <Classic_DrumParty.label>TODO</Classic_DrumParty.label>
+  <!-- EN: A celebratory gathering for your colonists to have fun. A leader will give an encouraging speech, then everyone will socialize for a while. -->
+  <Classic_DrumParty.description>TODO</Classic_DrumParty.description>
+  
   <!-- EN: conversion ritual -->
   <Conversion.label>พิธีกรรมการแปลง</Conversion.label>
   <!-- EN: Try to persuade someone into joining your ideoligion. -->
@@ -52,6 +62,11 @@
   <!-- EN: A rousing speech intended to improve morale. Colonists will gather, and the leader will speak for a few hours. If all goes well, listeners will feel inspired, and gain respect for the leader. If it goes poorly, the speech will do social damage. -->
   <LeaderSpeech.description>TODO</LeaderSpeech.description>
   
+  <!-- EN: role change -->
+  <RoleChange.label>TODO</RoleChange.label>
+  <!-- EN: A ceremony for changing social roles. The person changing roles will give a speech while others gather around. The required number of spectators must attend. -->
+  <RoleChange.description>TODO</RoleChange.description>
+  
   <!-- EN: scarification -->
   <ScarificationCeremony.label>การทำให้เป็นแผลเป็น</ScarificationCeremony.label>
   <!-- EN: A ritualistic scarring where a cutter carves ideoligious symbols into a target. The audience will watch as the cutter gives a speech, performs the cutting, then says some finishing words. -->
@@ -64,17 +79,17 @@
   
   <!-- EN: trial -->
   <Trial.label>การทดลอง</Trial.label>
-  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilites of the accused and accuser, and the number of spectators. -->
+  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilities of the accused and accuser, and the number of spectators. -->
   <Trial.description>TODO</Trial.description>
   
   <!-- EN: trial -->
   <TrialMentalState.label>การทดลอง</TrialMentalState.label>
-  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilites of the accused and accuser, and the number of spectators. -->
+  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilities of the accused and accuser, and the number of spectators. -->
   <TrialMentalState.description>TODO</TrialMentalState.description>
   
   <!-- EN: trial -->
   <TrialPrisoner.label>การทดลอง</TrialPrisoner.label>
-  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilites of the accused and accuser, and the number of spectators. -->
+  <!-- EN: A trial over some heinous accusation. The initiator will accuse someone of terrible wrongdoing and gather people for a trial. Spectators will listen as the accuser and accused argue back and forth, then decide if the accusation is true. If the accused is convicted, you can freely banish, arrest or execute them and nobody will mind. The chance of a conviction depends on the social abilities of the accused and accuser, and the number of spectators. -->
   <TrialPrisoner.description>TODO</TrialPrisoner.description>
   
 </LanguageData>

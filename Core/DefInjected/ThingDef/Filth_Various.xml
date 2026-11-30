@@ -10,11 +10,17 @@
   <!-- EN: ash -->
   <Filth_Ash.label>ขี้เถ้า</Filth_Ash.label>
   
+  <!-- EN: blast mark -->
+  <Filth_BlastMark.label>TODO</Filth_BlastMark.label>
+  
   <!-- EN: blood -->
   <Filth_Blood.label>เลือด</Filth_Blood.label>
   
   <!-- EN: bugblood -->
   <Filth_BloodInsect.label>เลือดแมลง</Filth_BloodInsect.label>
+  
+  <!-- EN: blood smear -->
+  <Filth_BloodSmear.label>TODO</Filth_BloodSmear.label>
   
   <!-- EN: corpse bile -->
   <Filth_CorpseBile.label>ของเหลวจากศพ</Filth_CorpseBile.label>
@@ -30,11 +36,23 @@
   <!-- EN: A puddle of flammable chemfuel. -->
   <Filth_Fuel.description>แอ่งของเชื้อเพลิงเคมีไวไฟ</Filth_Fuel.description>
   
+  <!-- EN: gestation fluid -->
+  <Filth_GestationFluid.label>TODO</Filth_GestationFluid.label>
+  
   <!-- EN: hair -->
   <Filth_Hair.label>ผม</Filth_Hair.label>
   
+  <!-- EN: loose ground -->
+  <Filth_LooseGround.label>TODO</Filth_LooseGround.label>
+  
   <!-- EN: machine bits -->
   <Filth_MachineBits.label>TODO</Filth_MachineBits.label>
+  
+  <!-- EN: ragged uniform -->
+  <Filth_MoldyUniform.label>TODO</Filth_MoldyUniform.label>
+  
+  <!-- EN: oil smear -->
+  <Filth_OilSmear.label>TODO</Filth_OilSmear.label>
   
   <!-- EN: building rubble -->
   <Filth_RubbleBuilding.label>เศษสิ่งก่อสร้าง</Filth_RubbleBuilding.label>
@@ -45,8 +63,14 @@
   <!-- EN: sand -->
   <Filth_Sand.label>ทราย</Filth_Sand.label>
   
+  <!-- EN: scattered documents -->
+  <Filth_ScatteredDocuments.label>TODO</Filth_ScatteredDocuments.label>
+  
   <!-- EN: slime -->
   <Filth_Slime.label>เมือก</Filth_Slime.label>
+  
+  <!-- EN: spent acid -->
+  <Filth_SpentAcid.label>TODO</Filth_SpentAcid.label>
   
   <!-- EN: trash -->
   <Filth_Trash.label>ขยะ</Filth_Trash.label>

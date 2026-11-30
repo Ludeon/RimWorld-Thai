@@ -6,6 +6,11 @@
   <!-- EN: A fertilized cassowary egg. If all goes well, it should hatch into a baby cassowary. It can be eaten raw, but it's much better cooked. -->
   <EggCassowaryFertilized.description>TODO</EggCassowaryFertilized.description>
   
+  <!-- EN: cassowary egg (unfert.) -->
+  <EggCassowaryUnfertilized.label>TODO</EggCassowaryUnfertilized.label>
+  <!-- EN: An unfertilized cassowary egg. It can be eaten raw, but it's much better cooked. -->
+  <EggCassowaryUnfertilized.description>TODO</EggCassowaryUnfertilized.description>
+  
   <!-- EN: chicken egg (fert.) -->
   <EggChickenFertilized.label>ไข่ไก่ (ปฏิสนธิ)</EggChickenFertilized.label>
   <!-- EN: A fertilized chicken egg. If all goes well, it should hatch into a chick. It can be eaten raw, but it's much better cooked. -->
@@ -20,6 +25,11 @@
   <EggCobraFertilized.label>ไข่งูเห่า (ปฏิสนธิ)</EggCobraFertilized.label>
   <!-- EN: A fertilized cobra egg. If all goes well, it should hatch into a baby cobra. It can be eaten raw, but it's much better cooked. -->
   <EggCobraFertilized.description>TODO</EggCobraFertilized.description>
+  
+  <!-- EN: cobra egg (unfert.) -->
+  <EggCobraUnfertilized.label>TODO</EggCobraUnfertilized.label>
+  <!-- EN: An unfertilized cobra egg. It can be eaten raw, but it's much better cooked. -->
+  <EggCobraUnfertilized.description>TODO</EggCobraUnfertilized.description>
   
   <!-- EN: duck egg (fert.) -->
   <EggDuckFertilized.label>ไข่เป็ด (ปฏิสนธิ)</EggDuckFertilized.label>
@@ -36,6 +46,11 @@
   <!-- EN: A fertilized emu egg. If all goes well, it should hatch into a baby emu. It can be eaten raw, but it's much better cooked. -->
   <EggEmuFertilized.description>TODO</EggEmuFertilized.description>
   
+  <!-- EN: emu egg (unfert.) -->
+  <EggEmuUnfertilized.label>TODO</EggEmuUnfertilized.label>
+  <!-- EN: An unfertilized emu egg. It can be eaten raw, but it's much better cooked. -->
+  <EggEmuUnfertilized.description>TODO</EggEmuUnfertilized.description>
+  
   <!-- EN: goose egg (fert.) -->
   <EggGooseFertilized.label>ไข่ห่าน (ปฏิสนธิ)</EggGooseFertilized.label>
   <!-- EN: A fertilized goose egg. If all goes well, it should hatch into a baby goose. It can be eaten raw, but it's much better cooked. -->
@@ -51,29 +66,54 @@
   <!-- EN: A fertilized iguana egg. If all goes well, it should hatch into a baby iguana. It can be eaten raw, but it's much better cooked. -->
   <EggIguanaFertilized.description>TODO</EggIguanaFertilized.description>
   
+  <!-- EN: iguana egg (unfert.) -->
+  <EggIguanaUnfertilized.label>TODO</EggIguanaUnfertilized.label>
+  <!-- EN: An unfertilized iguana egg. It can be eaten raw, but it's much better cooked. -->
+  <EggIguanaUnfertilized.description>TODO</EggIguanaUnfertilized.description>
+  
   <!-- EN: ostrich egg (fert.) -->
   <EggOstrichFertilized.label>ไข่นกกระจอกเทศ (ปฏิสนธิ)</EggOstrichFertilized.label>
   <!-- EN: A fertilized ostrich egg. If all goes well, it should hatch into a baby ostrich. It can be eaten raw, but it's much better cooked. -->
   <EggOstrichFertilized.description>TODO</EggOstrichFertilized.description>
+  
+  <!-- EN: ostrich egg (unfert.) -->
+  <EggOstrichUnfertilized.label>TODO</EggOstrichUnfertilized.label>
+  <!-- EN: An unfertilized ostrich egg. It can be eaten raw, but it's much better cooked. -->
+  <EggOstrichUnfertilized.description>TODO</EggOstrichUnfertilized.description>
   
   <!-- EN: tortoise egg (fert.) -->
   <EggTortoiseFertilized.label>ไข่เต่า (ปฏิสนธิ)</EggTortoiseFertilized.label>
   <!-- EN: A fertilized tortoise egg. If all goes well, it should hatch into a baby tortoise. It can be eaten raw, but it's much better cooked. -->
   <EggTortoiseFertilized.description>TODO</EggTortoiseFertilized.description>
   
+  <!-- EN: tortoise egg (unfert.) -->
+  <EggTortoiseUnfertilized.label>TODO</EggTortoiseUnfertilized.label>
+  <!-- EN: An unfertilized tortoise egg. It can be eaten raw, but it's much better cooked. -->
+  <EggTortoiseUnfertilized.description>TODO</EggTortoiseUnfertilized.description>
+  
   <!-- EN: turkey egg (fert.) -->
   <EggTurkeyFertilized.label>ไข่ไก่งวง (ปฏิสนธิ)</EggTurkeyFertilized.label>
   <!-- EN: A fertilized turkey egg. If all goes well, it should hatch into a baby turkey. It can be eaten raw, but it's much better cooked. -->
   <EggTurkeyFertilized.description>TODO</EggTurkeyFertilized.description>
   
+  <!-- EN: turkey egg (unfert.) -->
+  <EggTurkeyUnfertilized.label>TODO</EggTurkeyUnfertilized.label>
+  <!-- EN: An unfertilized turkey egg. It can be eaten raw, but it's much better cooked. -->
+  <EggTurkeyUnfertilized.description>TODO</EggTurkeyUnfertilized.description>
+  
   <!-- EN: insect jelly -->
   <InsectJelly.label>เจลลี่แมลง</InsectJelly.label>
-  <!-- EN: Jelly stored and used as food by oversized insects. It is smooth, rich, and fulfills the recreation need of those who consume it. Because of its unique biological properties, it can nourish almost any creature and never rots. -->
+  <!-- EN: Jelly stored and used as food by oversized insects. It is smooth, rich, and fulfills the recreation need of those who consume it. Because of its unique biological properties, it can nourish almost any creature and never rots.\n\nOddly, its texture and nutrient balance makes it an ideal baby food. -->
   <InsectJelly.description>TODO</InsectJelly.description>
   
   <!-- EN: milk -->
   <Milk.label>นม</Milk.label>
-  <!-- EN: Milk from an animal. -->
+  <!-- EN: Milk from an animal.\n\nMilk can be fed to human babies. -->
   <Milk.description>TODO</Milk.description>
+  
+  <!-- EN: skull -->
+  <Skull.label>TODO</Skull.label>
+  <!-- EN: A human skull. -->
+  <Skull.description>TODO</Skull.description>
   
 </LanguageData>

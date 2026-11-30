@@ -11,6 +11,11 @@
   <!-- EN: The percentage yield someone receives when they shear, milk, or otherwise gather resources from a living animal.\n\nHigher percentages reduce the chance of wasting the product. -->
   <AnimalGatherYield.description>เปอร์เซ็นผลผลิตที่ได้รับเมื่อตัดขน รีดนม หรือเก็บเกี่ยวผลผลิตใดๆจากสัตว์ ยิ่งเปอร์เซ็นมากยิ่งลดโอกาศผลผลิตจะสูญเสียไป</AnimalGatherYield.description>
   
+  <!-- EN: cleaning speed multiplier -->
+  <CleaningSpeed.label>TODO</CleaningSpeed.label>
+  <!-- EN: A multiplier on how fast this cleans up filth from the ground. -->
+  <CleaningSpeed.description>TODO</CleaningSpeed.description>
+  
   <!-- EN: construction speed -->
   <ConstructionSpeed.label>ความเร็วในการก่อสร้าง</ConstructionSpeed.label>
   <!-- EN: The speed at which this person constructs and repairs buildings. -->
@@ -35,6 +40,16 @@
   <FixBrokenDownBuildingSuccessChance.label>โอกาสสำเร็จในการซ่อมแซม</FixBrokenDownBuildingSuccessChance.label>
   <!-- EN: The chance that this person will successfully repair a broken down building using a component.\n\nFailing means wasting time and resources.\nNote that this only applies to repairing breakdowns, which is different from repairing damage. -->
   <FixBrokenDownBuildingSuccessChance.description>โอกาสที่บุคคลนี้จะซ่อมแซมอาคารพังด้วยส่วนประกอบต่างๆได้สำเร็จ ความผิดพลาดหมายถึงเสียเวลาและทรัพยากร โน้ตว่านี้ค่านี้มีผลเมื่อซ่อมแซมของพังเท่านั้น ซึ่งจะแตกต่างกับการซ่อมแซมสิ่งที่ได้รับความเสียหาย</FixBrokenDownBuildingSuccessChance.description>
+  
+  <!-- EN: hacking speed -->
+  <HackingSpeed.label>TODO</HackingSpeed.label>
+  <!-- EN: How fast this person can hack into computer terminals. -->
+  <HackingSpeed.description>TODO</HackingSpeed.description>
+  
+  <!-- EN: hacking stealth -->
+  <HackingStealth.label>TODO</HackingStealth.label>
+  <!-- EN: How much hacking progress can be made on average before this person is temporarily locked out of a computer system. Only certain systems are capable of detecting hacking. -->
+  <HackingStealth.description>TODO</HackingStealth.description>
   
   <!-- EN: hunting stealth -->
   <HuntingStealth.label>ซ่อนตัวล่าสัตว์</HuntingStealth.label>
@@ -61,6 +76,11 @@
   <!-- EN: The speed at which this person sows and harvests plants. -->
   <PlantWorkSpeed.description>ความเร็วที่บุคคลนี้ปลูกและเก็บเกี่ยวพืช</PlantWorkSpeed.description>
   
+  <!-- EN: reading speed -->
+  <ReadingSpeed.label>TODO</ReadingSpeed.label>
+  <!-- EN: A multiplier on how fast this person can read. -->
+  <ReadingSpeed.description>TODO</ReadingSpeed.description>
+  
   <!-- EN: research speed -->
   <ResearchSpeed.label>ความเร็วในการวิจัย</ResearchSpeed.label>
   <!-- EN: How fast this person performs research and how quickly they can find things using scanning equipment. -->
@@ -75,5 +95,7 @@
   <WorkSpeedGlobal.label>ความเร็วในการทำงาน</WorkSpeedGlobal.label>
   <!-- EN: A multiplier on a character's speed at doing any kind of work. -->
   <WorkSpeedGlobal.description>ตัวคูณต่อความเร็วในการทำงานของตัวละคร ต่องานประเภทใดๆก็ตาม</WorkSpeedGlobal.description>
+  <!-- EN: Offset from mechanitor -->
+  <WorkSpeedGlobal.parts.2.label>TODO</WorkSpeedGlobal.parts.2.label>
   
 </LanguageData>

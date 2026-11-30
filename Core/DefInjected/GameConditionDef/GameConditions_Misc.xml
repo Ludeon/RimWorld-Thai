@@ -91,20 +91,20 @@
   
   <!-- EN: toxic fallout -->
   <ToxicFallout.label>ฝุ่นรังสีพิษ</ToxicFallout.label>
-  <!-- EN: A plume of toxic dust from some distant source is slowly settling over this entire region. Any living thing not under a roof will be slowly poisoned, and items left outside will corrode. -->
+  <!-- EN: A plume of toxic dust is slowly settling over this entire region. Any living thing not under a roof will be slowly poisoned, and items left outside will corrode. -->
   <ToxicFallout.description>ฝุ่นละอองพิษจากที่ห่างไกลได้ลอยลงมาที่ภูมิภาคนี้อย่างช้า ๆ สิ่งมีชีวิตใด ๆ ที่ไม่ได้อยู่ใต้หลังคาจะโดนพิษไปอย่างช้า ๆ และไอเท็มที่ทิ้งไว้ข้างนอกก็จะสึกกร่อนอีกด้วย</ToxicFallout.description>
   <!-- EN: a cloud of toxic fallout will blanket the area around [map_definite] for [gameConditionDuration_duration], killing outdoor plant and animal life -->
   <ToxicFallout.descriptionFuture>เมฆฝุ่นรังสีพิษจะปกคลุมพื้นที่รอบ ๆ [map_definite] เป็นเวลา [gameConditionDuration_duration] มันจะฆ่าพืชและสัตว์ข้างนอกตายหมด</ToxicFallout.descriptionFuture>
   <!-- EN: The worst of the toxic fallout has settled. -->
   <ToxicFallout.endMessage>ส่วนที่แย่ที่สุดของฝุ่นรังสีพิษจางหายไปแล้ว</ToxicFallout.endMessage>
-  <!-- EN: A distant chemical fire has released a plume of poison over this entire region.\n\nAny person or creature not under a roof will be slowly sickened by the toxic dust settling out of the atmosphere.\n\nIt will last for anywhere between a few days to over a quadrum. -->
+  <!-- EN: A distant chemical fire has released a plume of poison over this entire region.\n\nAny person or creature not under a roof will be slowly sickened by the toxic dust settling out of the atmosphere.\n\nIt will last for anywhere between a few days to nearly a quadrum. -->
   <ToxicFallout.letterText>ไฟไหม้วัสดุเคมีจากที่ห่างไกลได้ปล่อยฝุ่นละอองพิษไปทั่วทั้งภูมิภาค\n\nใครหรือตัวอะไรก็ตามที่ไม่อยู่ใต้หลังคาจะเจ็บป่วยอย่างช้า ๆ จากฝุ่นพิษที่ลอยลงมาจากชั้นบรรยากาศ\n\nมันจะอยู่เป็นเช่นนั้นนานนับตั้งแต่ไม่กี่วันจนถึงเกินหนึ่งฤดูไป</ToxicFallout.letterText>
   
   <!-- EN: volcanic winter -->
   <VolcanicWinter.label>ฤดูหนาวจากภูเขาไฟ</VolcanicWinter.label>
   <!-- EN: Some distant volcano or fire is choking the atmosphere with ash, significantly reducing the amount of light which reaches the surface. Temperatures will be colder and plants will grow slower. -->
   <VolcanicWinter.description>ภูเขาไฟหรือไม่ก็ไฟที่ไหนห่างไกลกำลังจุเถ้าถ่านขึ้นไปในชั้นบรรยากาศ ทำให้แสงที่ส่องเข้ามาถึงพื้นนั้นลดลงไปอย่างมาก อุณหภูมิจะเย็นลง และพืชก็จะเติบโตช้าลง</VolcanicWinter.description>
-  <!-- EN: a layer of ash will be desposited in the upper atmosphere, reducing sunlight around [map_definite] for [gameConditionDuration_duration], seriously harming the local ecosystem -->
+  <!-- EN: a layer of ash will be deposited in the upper atmosphere, reducing sunlight around [map_definite] for [gameConditionDuration_duration], seriously harming the local ecosystem -->
   <VolcanicWinter.descriptionFuture>มีชั้นเถ้าถ่านจุอยู่ในชั้นบรรยากาศตอนบน ทำให้แสงอาทิตย์รอบ ๆ [map_definite] ลดลงเป็นเวลา [gameConditionDuration_duration] ส่งผลเสียต่อระบบนิเวศในท้องที่เป็นอย่างมาก</VolcanicWinter.descriptionFuture>
   <!-- EN: Most of the ash has settled. -->
   <VolcanicWinter.endMessage>เถ้าถ่านส่วนใหญ่จางหายไปแล้ว</VolcanicWinter.endMessage>
