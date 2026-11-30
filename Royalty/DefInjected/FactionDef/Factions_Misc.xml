@@ -5,6 +5,10 @@
   <OutlanderRefugee.label>กลุ่มผู้ลี้ภัยต่างประเทศ</OutlanderRefugee.label>
   <!-- EN: A group of outlander refugees claiming to have lost their home. -->
   <OutlanderRefugee.description>กลุ่มผู้ลี้ภัยชาวต่างประเทศอ้างว่าสูญเสียบ้านของพวกเขา</OutlanderRefugee.description>
+  <!-- EN: leader -->
+  <OutlanderRefugee.leaderTitle>TODO</OutlanderRefugee.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <OutlanderRefugee.messageDefendersAttacking>TODO</OutlanderRefugee.messageDefendersAttacking>
   <!-- EN: refugee -->
   <OutlanderRefugee.pawnSingular>ผู้ลี้ภัย</OutlanderRefugee.pawnSingular>
   <!-- EN: refugees -->

@@ -3,11 +3,15 @@
   
   <!-- EN: blood filtration -->
   <BloodFiltration.label>การกรองโลหิต</BloodFiltration.label>
+  <!-- EN: pneumatics -->
+  <BloodFiltration.labelDrones>TODO</BloodFiltration.labelDrones>
   <!-- EN: fluid reprocessing -->
   <BloodFiltration.labelMechanoids>การเปลื่ยนถ่ายของเหลว</BloodFiltration.labelMechanoids>
   
   <!-- EN: blood pumping -->
   <BloodPumping.label>การสูบฉีดโลหิต</BloodPumping.label>
+  <!-- EN: battery integrity -->
+  <BloodPumping.labelDrones>TODO</BloodPumping.labelDrones>
   <!-- EN: power generation -->
   <BloodPumping.labelMechanoids>การสร้างพลังงาน</BloodPumping.labelMechanoids>
   
@@ -16,6 +20,10 @@
   
   <!-- EN: consciousness -->
   <Consciousness.label>สติสัมปชัญญะ</Consciousness.label>
+  <!-- EN: Sentience -->
+  <Consciousness.labelAnomalyEntity>TODO</Consciousness.labelAnomalyEntity>
+  <!-- EN: Performance -->
+  <Consciousness.labelDrones>TODO</Consciousness.labelDrones>
   <!-- EN: Data processing -->
   <Consciousness.labelMechanoids>การจัดการข้อมูล</Consciousness.labelMechanoids>
   
@@ -28,7 +36,7 @@
   <!-- EN: manipulation -->
   <Manipulation.label>การใช้มือ</Manipulation.label>
   
-  <!-- EN: metabolism -->
+  <!-- EN: digestion -->
   <Metabolism.label>การเผาผลาญ</Metabolism.label>
   
   <!-- EN: moving -->

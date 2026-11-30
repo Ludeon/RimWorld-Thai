@@ -13,6 +13,9 @@
   <!-- EN: armor -->
   <ApparelArmor.label>เกราะ</ApparelArmor.label>
   
+  <!-- EN: misc -->
+  <ApparelMisc.label>TODO</ApparelMisc.label>
+  
   <!-- EN: noble apparel -->
   <ApparelNoble.label>เครื่องแต่งกายชั้นสูง</ApparelNoble.label>
   
@@ -34,6 +37,9 @@
   <!-- EN: bionic -->
   <BodyPartsBionic.label>ไบโอนิค</BodyPartsBionic.label>
   
+  <!-- EN: mechtech -->
+  <BodyPartsMechtech.label>TODO</BodyPartsMechtech.label>
+  
   <!-- EN: natural -->
   <BodyPartsNatural.label>อวัยวะธรรมชาติ</BodyPartsNatural.label>
   
@@ -45,6 +51,12 @@
   
   <!-- EN: ultratech -->
   <BodyPartsUltra.label>อุลตร้าเทค</BodyPartsUltra.label>
+  
+  <!-- EN: bookEffects -->
+  <BookEffects.label>TODO</BookEffects.label>
+  
+  <!-- EN: books -->
+  <Books.label>TODO</Books.label>
   
   <!-- EN: buildings -->
   <Buildings.label>สิ่งก่อสร้าง</Buildings.label>
@@ -127,6 +139,9 @@
   <!-- EN: items -->
   <Items.label>ไอเท็ม</Items.label>
   
+  <!-- EN: misc -->
+  <ItemsMisc.label>TODO</ItemsMisc.label>
+  
   <!-- EN: leathers -->
   <Leathers.label>แผ่นหนัง</Leathers.label>
   
@@ -160,17 +175,26 @@
   <!-- EN: plants -->
   <Plants.label>พืช</Plants.label>
   
+  <!-- EN: research -->
+  <ResearchGain.label>TODO</ResearchGain.label>
+  
   <!-- EN: raw resources -->
   <ResourcesRaw.label>ทรัพยากร</ResourcesRaw.label>
   
   <!-- EN: root -->
   <Root.label>ราก</Root.label>
   
+  <!-- EN: skill gain -->
+  <SkillGain.label>TODO</SkillGain.label>
+  
   <!-- EN: stone blocks -->
   <StoneBlocks.label>บล็อกหิน</StoneBlocks.label>
   
   <!-- EN: stone chunks -->
   <StoneChunks.label>ชิ้นส่วนหิน</StoneChunks.label>
+  
+  <!-- EN: stumps -->
+  <Stumps.label>TODO</Stumps.label>
   
   <!-- EN: techprints -->
   <Techprints.label>TODO</Techprints.label>
@@ -192,6 +216,9 @@
   
   <!-- EN: ranged weapons -->
   <WeaponsRanged.label>อาวุธระยะไกล</WeaponsRanged.label>
+  
+  <!-- EN: unique weapons -->
+  <WeaponsUnique.label>TODO</WeaponsUnique.label>
   
   <!-- EN: wools -->
   <Wools.label>ผ้าขนสัตว์</Wools.label>

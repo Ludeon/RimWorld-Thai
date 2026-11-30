@@ -7,7 +7,7 @@
   <!-- EN: Follow master while the master is doing field work (hunting or taming animals). -->
   <FollowFieldwork.headerTip>คอยตามเจ้านาย ระหว่างเจ้านายทำงานกลางแจ้ง (ล่าสัตว์ หรือทำให้สัตว์เชื่อง)</FollowFieldwork.headerTip>
   
-  <!-- EN: Mark animals to be hunted by your hunters. -->
+  <!-- EN: Mark animals to be hunted by your hunters.\n\nOnly hunters with suitable ranged weapons will hunt. -->
   <Hunt.headerTip>ทำเครื่องหมายสัตว์ที่จะให้พรานของคุณล่า</Hunt.headerTip>
   
   <!-- EN: Release to wild -->
@@ -15,6 +15,9 @@
   
   <!-- EN: Slaughter -->
   <Slaughter.headerTip>ฆ่า</Slaughter.headerTip>
+  
+  <!-- EN: Sterilize -->
+  <Sterile.headerTip>TODO</Sterile.headerTip>
   
   <!-- EN: Tame a wild animal. -->
   <Tame.headerTip>ฝึกสัตว์ป่าให้เชื่อง</Tame.headerTip>

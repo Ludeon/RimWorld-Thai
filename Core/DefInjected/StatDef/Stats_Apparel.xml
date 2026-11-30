@@ -24,7 +24,7 @@
   
   <!-- EN: Shield max energy -->
   <EnergyShieldEnergyMax.label>โล่ พลังงานสูงสุด</EnergyShieldEnergyMax.label>
-  <!-- EN: The maximum energy a shield belt can have at one time.\n\nMore energy absorbs more damage. -->
+  <!-- EN: The maximum energy a shield can have at one time.\n\nMore energy absorbs more damage. -->
   <EnergyShieldEnergyMax.description>พลังงานสูงสุดที่เข็มขัดโล่สามารถมีได้ในเวลาหนึ่งๆ พลังงานยิ่งมากยิ่งรับความเสียหายได้เยอะ</EnergyShieldEnergyMax.description>
   
   <!-- EN: Shield recharge rate -->
@@ -55,11 +55,16 @@
   <!-- EN: Insulation - Heat (armor stat) -->
   <Insulation_Heat.labelForFullStatList>ฉนวนกัน - ความร้อน (ค่าเกราะ)</Insulation_Heat.labelForFullStatList>
   
-  <!-- EN: Smokepop pack radius -->
-  <SmokepopBeltRadius.label>รัศมีเข็มขัดสโม้คป๊อบ</SmokepopBeltRadius.label>
-  <!-- EN: The area obscured when a smokepop pack detonates. -->
-  <SmokepopBeltRadius.description>พื้นที่ที่บดบังโดยควันเมื่อเข้มขัดทำงาน</SmokepopBeltRadius.description>
+  <!-- EN: Effect radius -->
+  <PackRadius.label>TODO</PackRadius.label>
+  <!-- EN: The area affected when this pack detonates. -->
+  <PackRadius.description>TODO</PackRadius.description>
   <!-- EN: {0} c -->
+  <PackRadius.formatString>TODO</PackRadius.formatString>
+  
+  <!-- UNUSED -->
+  <SmokepopBeltRadius.label>รัศมีเข็มขัดสโม้คป๊อบ</SmokepopBeltRadius.label>
+  <SmokepopBeltRadius.description>พื้นที่ที่บดบังโดยควันเมื่อเข้มขัดทำงาน</SmokepopBeltRadius.description>
   <SmokepopBeltRadius.formatString>{0} ช.</SmokepopBeltRadius.formatString>
   
   <!-- EN: Armor - Material effect multiplier -->

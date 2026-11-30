@@ -1,6 +1,9 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   
+  <!-- EN: Analyzing TargetA. -->
+  <AnalyzeItem.reportString>TODO</AnalyzeItem.reportString>
+  
   <!-- EN: arresting TargetA. -->
   <Arrest.reportString>กำลังจับกุม TargetA</Arrest.reportString>
   
@@ -15,6 +18,9 @@
   
   <!-- EN: carrying TargetA. -->
   <CarryDownedPawnToExit.reportString>กำลังขน TargetA</CarryDownedPawnToExit.reportString>
+  
+  <!-- EN: carrying TargetA. -->
+  <CarryDownedPawnToPortal.reportString>TODO</CarryDownedPawnToPortal.reportString>
   
   <!-- EN: carrying TargetA to cryptosleep casket. -->
   <CarryToCryptosleepCasket.reportString>กำลังขน TargetA ไปยังโลงคริปโตสลีป</CarryToCryptosleepCasket.reportString>
@@ -37,6 +43,9 @@
   <!-- EN: deconstructing TargetA. -->
   <Deconstruct.reportString>กำลังรื้อ TargetA</Deconstruct.reportString>
   
+  <!-- EN: deconstructing TargetA. -->
+  <DeconstructForBlueprint.reportString>TODO</DeconstructForBlueprint.reportString>
+  
   <!-- EN: feeding TargetA to TargetB. -->
   <DeliverFood.reportString>กำลังนำ TargetA ไปให้ TargetB</DeliverFood.reportString>
   
@@ -46,8 +55,17 @@
   <!-- EN: escorting prisoner TargetA. -->
   <EscortPrisonerToBed.reportString>กำลังนำตัวนักโทษ TargetA ไปยังเตียง</EscortPrisonerToBed.reportString>
   
+  <!-- EN: extracting skull from TargetA. -->
+  <ExtractSkull.reportString>TODO</ExtractSkull.reportString>
+  
+  <!-- EN: extracting TargetA. -->
+  <ExtractTree.reportString>TODO</ExtractTree.reportString>
+  
   <!-- EN: feeding TargetA to TargetB. -->
   <FeedPatient.reportString>กำลังป้อน TargetA ให้ TargetB</FeedPatient.reportString>
+  
+  <!-- EN: filling in TargetA. -->
+  <FillIn.reportString>TODO</FillIn.reportString>
   
   <!-- EN: building TargetA. -->
   <FinishFrame.reportString>กำลังสร้าง TargetA</FinishFrame.reportString>
@@ -57,6 +75,9 @@
   
   <!-- EN: executing TargetA. -->
   <GuiltyColonistExecution.reportString>กำลังดำเนินการ TargetA</GuiltyColonistExecution.reportString>
+  
+  <!-- EN: hacking TargetA. -->
+  <Hack.reportString>TODO</Hack.reportString>
   
   <!-- EN: harvesting TargetA. -->
   <Harvest.reportString>กำลังเก็บเกี่ยว TargetA</Harvest.reportString>
@@ -88,8 +109,17 @@
   <!-- EN: scanning at TargetA. -->
   <OperateScanner.reportString>กำลังแสกน TargetA</OperateScanner.reportString>
   
+  <!-- EN: painting TargetA. -->
+  <PaintBuilding.reportString>TODO</PaintBuilding.reportString>
+  
+  <!-- EN: painting TargetA. -->
+  <PaintFloor.reportString>TODO</PaintFloor.reportString>
+  
   <!-- EN: building TargetA. -->
   <PlaceNoCostFrame.reportString>กำลังสร้าง TargetA</PlaceNoCostFrame.reportString>
+  
+  <!-- EN: planting TargetA. -->
+  <PlantSeed.reportString>TODO</PlantSeed.reportString>
   
   <!-- EN: attempting to recruit TargetA. -->
   <PrisonerAttemptRecruit.reportString>กำลังพยายามชักชวน TargetA</PrisonerAttemptRecruit.reportString>
@@ -106,17 +136,32 @@
   <!-- EN: removing floor. -->
   <RemoveFloor.reportString>กำลังรื้อพื้น</RemoveFloor.reportString>
   
+  <!-- EN: removing foundation. -->
+  <RemoveFoundation.reportString>TODO</RemoveFoundation.reportString>
+  
+  <!-- EN: removing paint from TargetA. -->
+  <RemovePaintBuilding.reportString>TODO</RemovePaintBuilding.reportString>
+  
+  <!-- EN: removing paint from TargetA. -->
+  <RemovePaintFloor.reportString>TODO</RemovePaintFloor.reportString>
+  
   <!-- EN: removing roof. -->
   <RemoveRoof.reportString>กำลังรื้อหลังคา</RemoveRoof.reportString>
   
   <!-- EN: repairing TargetA. -->
   <Repair.reportString>กำลังซ่อมแซม TargetA</Repair.reportString>
   
+  <!-- EN: replanting TargetA. -->
+  <Replant.reportString>TODO</Replant.reportString>
+  
   <!-- EN: rescuing TargetA. -->
   <Rescue.reportString>กำลังช่วยเหลือ TargetA</Rescue.reportString>
   
   <!-- EN: researching. -->
   <Research.reportString>กำลังค้นคว้าวิจัย</Research.reportString>
+  
+  <!-- EN: leading TargetA to hitching spot. -->
+  <RopeRoamerToHitchingPost.reportString>TODO</RopeRoamerToHitchingPost.reportString>
   
   <!-- EN: leading TargetA to TargetC. -->
   <RopeRoamerToUnenclosedPen.reportString>นำ TargetA สู่ TargetC</RopeRoamerToUnenclosedPen.reportString>
@@ -143,10 +188,13 @@
   <Steal.reportString>กำลังขโมย TargetA.</Steal.reportString>
   
   <!-- EN: Studying TargetA. -->
-  <StudyThing.reportString>กำลังศึกษา TargetA</StudyThing.reportString>
+  <StudyInteract.reportString>กำลังศึกษา TargetA</StudyInteract.reportString>
+  
+  <!-- EN: Studying TargetA. -->
+  <StudyItem.reportString>TODO</StudyItem.reportString>
   
   <!-- EN: taking TargetA to bed. -->
-  <TakeToBedToOperate.reportString>กำลังพา TargetA ไปที่เตียง</TakeToBedToOperate.reportString>
+  <TakeDownedPawnToBedDrafted.reportString>TODO</TakeDownedPawnToBedDrafted.reportString>
   
   <!-- EN: taking TargetA to bed. -->
   <TakeToBedToOperate.reportString>กำลังพา TargetA ไปที่เตียง</TakeToBedToOperate.reportString>
@@ -165,6 +213,9 @@
   
   <!-- EN: uninstalling TargetA. -->
   <Uninstall.reportString>กำลังถอนติดตั้ง TargetA</Uninstall.reportString>
+  
+  <!-- EN: unroping TargetA. -->
+  <Unrope.reportString>TODO</Unrope.reportString>
   
   <!-- EN: using comms console. -->
   <UseCommsConsole.reportString>กำลังใช้เครื่องควมคุมการสื่อสาร</UseCommsConsole.reportString>

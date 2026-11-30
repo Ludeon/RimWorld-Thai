@@ -27,9 +27,9 @@
   <JealousRage.stages.s_jealousy.description>TODO</JealousRage.stages.s_jealousy.description>
   
   <!-- EN: {WEAPON}'s kill thirst -->
-  <KillThirst.stages.s_kill_thirst.label>TODO</KillThirst.stages.s_kill_thirst.label>
+  <KillThirst_Weapon.stages.s_kill_thirst.label>TODO</KillThirst_Weapon.stages.s_kill_thirst.label>
   <!-- EN: My bonded weapon {WEAPON} is angry it has gone so long without killing. I can feel its rage. -->
-  <KillThirst.stages.s_kill_thirst.description>TODO</KillThirst.stages.s_kill_thirst.description>
+  <KillThirst_Weapon.stages.s_kill_thirst.description>TODO</KillThirst_Weapon.stages.s_kill_thirst.description>
   
   <!-- EN: {WEAPON}'s kill sorrow -->
   <OnKill_BadThought.stages.s_kill_sorrow.label>TODO</OnKill_BadThought.stages.s_kill_sorrow.label>

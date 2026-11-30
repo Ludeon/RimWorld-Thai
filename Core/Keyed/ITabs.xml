@@ -48,8 +48,16 @@
   <TabFormingCaravan>คาราวาน</TabFormingCaravan>
   <!-- EN: Contents -->
   <TabTransporterContents>บรรทุก</TabTransporterContents>
+  <!-- EN: Travel -->
+  <TabMapPortalContents>TODO</TabMapPortalContents>
   <!-- EN: Contents -->
   <TabCasketContents>เนื้อหา</TabCasketContents>
+  <!-- EN: Details -->
+  <TabBookContents>TODO</TabBookContents>
+  <!-- EN: Study -->
+  <TabStudyNotesContents>TODO</TabStudyNotesContents>
+  <!-- EN: Auto-cut -->
+  <TabWindTurbineAutoCut>TODO</TabWindTurbineAutoCut>
   
   <!-- Bills tab  -->
   <!-- EN: Add bill -->
@@ -64,7 +72,7 @@
   <BoundWorkerIs>คนงาน: {1_labelShort}</BoundWorkerIs>
   <!-- EN: Plant -->
   <PlantVerb>ปลูก</PlantVerb>
-  <!-- EN: Copied bill cannot be pasted here. -->
+  <!-- EN: Copied bill cannot be pasted here -->
   <ClipboardBillNotAvailableHere>ใบสั่งที่คัดลอกมาวางที่นี่ไม่ได้</ClipboardBillNotAvailableHere>
   <!-- EN: Move up -->
   <ReorderBillUpTip>เลื่อนขึ้น</ReorderBillUpTip>
@@ -80,6 +88,8 @@
   <PasteBillTip>วาง</PasteBillTip>
   <!-- EN: can't add more -->
   <PasteBillTip_LimitReached>เพิ่มไม่ได้แล้ว</PasteBillTip_LimitReached>
+  <!-- EN: Finishes in -->
+  <FinishesIn>TODO</FinishesIn>
 
   <!-- Guest/prisoner tab -->
   <!-- EN: Resistance -->
@@ -102,13 +112,13 @@
   <NotWhileAsleep>ไม่ใช่ตอนหลับ</NotWhileAsleep>
   <!-- EN: Breaking out now -->
   <CurrentlyPrisonBreaking>TODO</CurrentlyPrisonBreaking>
-  <!-- EN: Multiplier for door count -->
+  <!-- EN: Door count -->
   <FactorForDoorCount>TODO</FactorForDoorCount>
-  <!-- EN: Multiplier for movement -->
+  <!-- EN: Movement -->
   <FactorForMovement>TODO</FactorForMovement>
   <!-- EN: Slave price -->
   <SlavePrice>ราคาทาส</SlavePrice>
-  <!-- EN: The base market value of this {0} if sold. -->
+  <!-- EN: The base market value of this slave if sold. -->
   <SlavePriceDescription>มูลค่าตลาดพื้นฐานของ {0} นี้หากขาย</SlavePriceDescription>
   <!-- EN: Gets food -->
   <GetsFood>ได้รับอาหาร</GetsFood>
@@ -122,6 +132,23 @@
   <ConsideredGuilty>ถือว่ามีความผิด (จะหมดอายุใน {0})</ConsideredGuilty>
   <!-- EN: Considered guilty -->
   <ConsideredGuiltyNoTimer>ถือว่ามีความผิด</ConsideredGuiltyNoTimer>
+  <!-- EN: Last resistance reduction -->
+  <LastRecruitment>TODO</LastRecruitment>
+  <!-- EN: How much {0_nameDef}'s resistance was reduced by {1} when {0_pronoun} was last recruited. -->
+  <LastRecruitmentDescription>TODO</LastRecruitmentDescription>
+  <!-- EN: Opinion of recruiter -->
+  <OpinionOfRecruiter>TODO</OpinionOfRecruiter>
+  <!-- EN: Recruiter negotiation ability -->
+  <RecruiterNegotiationAbility>TODO</RecruiterNegotiationAbility>
+  <!-- EN: Unwavering loyalty -->
+  <NonRecruitable>TODO</NonRecruitable>
+  <!-- EN: This prisoner is so unwaveringly loyal to their home that they refuse to be recruited entirely. -->
+  <NonRecruitableTip>TODO</NonRecruitableTip>
+  <!-- EN: What type of medicine can be given to this prisoner. -->
+  <MedicineQualityDescriptionPrisoner>TODO</MedicineQualityDescriptionPrisoner>
+
+
+
 
   <!-- Medical - general -->
   <!-- EN: Move speed -->
@@ -148,7 +175,7 @@
   <PainLevel>เจ็บปวด</PainLevel>
   <!-- EN: Injured -->
   <Injured>บาดเจ็บ</Injured>
-  <!-- EN: Untended injury -->
+  <!-- EN: untended injury -->
   <UntendedInjury>บาดเจ็บโดยไม่ได้ตั้งใจ</UntendedInjury>
   <!-- EN: no health conditions -->
   <NoHealthConditions>ไม่มีสภาวะด้านสุขภาพ</NoHealthConditions>
@@ -168,9 +195,9 @@
   <WontBleedOutSoon>ไม่มีอันตรายทันที</WontBleedOutSoon>
   <!-- EN: Overview -->
   <HealthOverview>โดยรวม</HealthOverview>
-  <!-- EN: Operations ({0}) -->
+  <!-- EN: Operations -->
   <MedicalOperationsShort>ดำเนินการ ({0})</MedicalOperationsShort>
-  <!-- EN: Modifications ({0}) -->
+  <!-- EN: Modifications -->
   <MedicalOperationsMechanoidsShort>การปรับเปลี่ยน ({0})</MedicalOperationsMechanoidsShort>
   <!-- EN: Medical operations -->
   <MedicalOperations>ดำเนินงานด้านการแพทย์</MedicalOperations>
@@ -186,19 +213,27 @@
   <SocialInteractionsLower>ปฏิสัมพันธ์ทางสังคม</SocialInteractionsLower>
   <!-- EN: Hunger rate -->
   <HungerRate>อัตราความหิว</HungerRate>
+  <!-- EN: Food consumption -->
+  <FoodConsumption>TODO</FoodConsumption>
   <!-- EN: Tiredness -->
   <Tiredness>ความเหนื่อย</Tiredness>
   <!-- EN: Pain -->
   <PainFactor>ความเจ็บปวด</PainFactor>
   <!-- EN: Prevents infection -->
   <PreventsInfection>ป้องกันจากการติดเชื้อ</PreventsInfection>
-  <!-- EN: Self-tend -->
-  <SelfTend>รักษาตัวเอง</SelfTend>
+  <!-- EN: Allow self-tend -->
+  <AllowSelfTend>TODO</AllowSelfTend>
   <!-- EN: {0} with self-tend enabled will automatically tend to themselves on the spot at {1} the normal efficiency. -->
-  <SelfTendTip>เปิดให้{0}รักษาด้วยตนเองโดยอัตโนมัติในสถานที่นั้นเลย มีผล {1} ของประสิทธิภาพการรักษาปกติ</SelfTendTip>
+  <AllowSelfTendTip>TODO</AllowSelfTendTip>
   <!-- EN: death in {0} -->
   <DeathIn>เสียชีวิตใน {0}</DeathIn>
-  
+  <!-- EN: Allow medicine -->
+  <AllowMedicine>TODO</AllowMedicine>
+  <!-- EN: What type of medicine can be given to this person. -->
+  <MedicineQualityDescription>TODO</MedicineQualityDescription>
+  <!-- EN: What type of food can be given to this person. -->
+  <FoodRestrictionDescription>TODO</FoodRestrictionDescription>
+
   <!-- Medical - Body and activities condition -->
   <!-- EN: None -->
   <None>ไม่มี</None>
@@ -234,28 +269,26 @@
   <Trainability>ศักยภาพในการฝึกฝน</Trainability>
   <!-- EN: Requires {0} trainability. -->
   <CannotTrainNotSmartEnough>ต้องใช้ศักยภาพในการฝึกฝน {0}</CannotTrainNotSmartEnough>
-  <!-- EN: {1_labelShort} is too small to train this. -->
+  <!-- EN: {0} is too small to train this. -->
   <CannotTrainTooSmall>{1_labelShort} มีขนาดเล็กเกินจะฝึกสิ่งนี้</CannotTrainTooSmall>
 
   <!-- EN: Prerequisite needed: {0} -->
   <TrainingNeedsPrerequisite>จำเป็นต้องมี: {0}</TrainingNeedsPrerequisite>
   
   <!-- Social tab -->
-  <!-- EN: (no relationships) -->
-  <NoRelationships>(ไม่มีความสัมพันธ์ใดๆ)</NoRelationships>
   <!-- EN: Kidnapped -->
   <Kidnapped>ถูกลักพาตัว</Kidnapped>
   <!-- EN: Lent to {FACTION_name}, returns in {1} -->
   <Lent>ให้ {FACTION_name} ยืมตัวไป, จะกลับมาใน {1}</Lent>
   <!-- EN: Missing -->
   <Missing>หายตัวไป</Missing>
-  <!-- EN: Slave -->
+  <!-- EN: slave -->
   <Slave>ทาส</Slave>
   <!-- EN: Faction leader -->
   <FactionLeader>ผู้นำฝ่าย</FactionLeader>
-  <!-- EN: Opinion of {1_labelShort} -->
+  <!-- EN: Opinion of {0} -->
   <OpinionOf>ความคิดเห็นของ {1_labelShort}</OpinionOf>
-  <!-- EN: {1_labelShort}'s opinion of me -->
+  <!-- EN: {0}'s opinion of me -->
   <SomeonesOpinionOfMe>{1_labelShort} มีความคิดเห็นต่อฉัน</SomeonesOpinionOfMe>
   <!-- EN: I'm dead -->
   <IAmDead>ฉันตาย</IAmDead>
@@ -329,7 +362,7 @@
   <ConfirmRemoveItemDialog>คุณต้องการเอา {0} ออกจริงๆ?</ConfirmRemoveItemDialog>
   
   <!-- Quests tab -->
-  <!-- EN: Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't recieve notifications about dismissed quests. -->
+  <!-- EN: Dismiss this quest and move it to the historical tab.\n\nThe quest can be un-dismissed at any time. Its effects and expiry times will proceed as normal. You won't receive notifications about dismissed quests. -->
   <DismissQuest>เมินเฉยเควสนี้และนำมันไปไว้ที่แท็บประวัติเหตุการณ์\n\nเควสสามารถเลิกเมินเฉยเมื่อไหร่ก็ได้ ผลกระทบและเวลาหมดอายุดำเนินไปตามปกติ แต่คุณจะไม่ได้รับการแจ้งเตือนเกี่ยวกับเควสที่เมินเฉย</DismissQuest>
   <!-- EN: Un-dismiss this quest.\n\nThe quest will be returned to the available or active tab, and notifications will be re-enabled. -->
   <UnDismissQuest>เลิกเมินเฉยเควสนี้\n\nเควสนี้จะถูกนำกลับไปที่แท็บกำลังทำ และจะกลับมามีการแจ้งเตือนอีกครั้ง</UnDismissQuest>
@@ -398,7 +431,27 @@
 
   <!-- EN: Pen is not enclosed -->
   <AutocutUnenclosedPen>ปากกาไม่ได้ถูกปิด</AutocutUnenclosedPen>
-  <!-- EN: Pen is not enclosed now, so auto-cut won’t occur. -->
+  <!-- EN: Pen is not enclosed now, so auto-cut won't occur. -->
   <AutocutUnenclosedPenTip>ปากกาไม่ได้ถูกปิดอยู่ในขณะนี้ ดังนั้นการตัดอัตโนมัติจะไม่เกิดขึ้น</AutocutUnenclosedPenTip>
+
+  <!-- EN: Auto-cut blocking plants -->
+  <WindTurbineAutoCut_EnabledCheckbox>TODO</WindTurbineAutoCut_EnabledCheckbox>
+  
+  <!-- Study tab  -->
+  <!-- EN: Study progress -->
+  <StudyNotesTab_StudyProgress>TODO</StudyNotesTab_StudyProgress>
+  <!-- EN: Ongoing -->
+  <StudyNotesTab_StudyProgressOngoing>TODO</StudyNotesTab_StudyProgressOngoing>
+  <!-- EN: Completed -->
+  <StudyNotesTab_StudyProgressCompleted>TODO</StudyNotesTab_StudyProgressCompleted>
+  <!-- EN: Toggle study -->
+  <StudyNotesTab_ToggleStudy>TODO</StudyNotesTab_ToggleStudy>
+  <!-- EN: No discoveries yet -->
+  <StudyNotesTab_NoDiscoveries>TODO</StudyNotesTab_NoDiscoveries>
+
+  <!-- UNUSED -->
+  <SelfTend>รักษาตัวเอง</SelfTend>
+  <SelfTendTip>เปิดให้{0}รักษาด้วยตนเองโดยอัตโนมัติในสถานที่นั้นเลย มีผล {1} ของประสิทธิภาพการรักษาปกติ</SelfTendTip>
+  <NoRelationships>(ไม่มีความสัมพันธ์ใดๆ)</NoRelationships>
 
 </LanguageData>

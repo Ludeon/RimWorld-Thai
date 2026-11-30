@@ -26,12 +26,28 @@
   <!-- EN: Medical tend quality is offset by this value. -->
   <MedicalTendQualityOffset.description>คุณภาพในการรักษาบวกลบด้วยค่านี้</MedicalTendQualityOffset.description>
   
+  <!-- EN: max power output -->
+  <PowerPlantMaxPowerOuput.label>TODO</PowerPlantMaxPowerOuput.label>
+  <!-- EN: The maximum power that this generator can output in ideal conditions. -->
+  <PowerPlantMaxPowerOuput.description>TODO</PowerPlantMaxPowerOuput.description>
+  <!-- EN: {0} W -->
+  <PowerPlantMaxPowerOuput.formatString>TODO</PowerPlantMaxPowerOuput.formatString>
+  
   <!-- EN: research speed factor -->
   <ResearchSpeedFactor.label>ปัจจัยความเร็วค้นคว้าวิจัย</ResearchSpeedFactor.label>
   <!-- EN: The speed at which people do research is multiplied by this value. -->
   <ResearchSpeedFactor.description>ความเร็วที่บุคคลทำการวิจัยคูณด้วยค่านี้</ResearchSpeedFactor.description>
   <!-- EN: Room cleanliness -->
   <ResearchSpeedFactor.parts.Room_cleanliness.customLabel>ความสะอาดห้อง</ResearchSpeedFactor.parts.Room_cleanliness.customLabel>
+  <!-- EN: Reading bonus -->
+  <ResearchSpeedFactor.parts.Reading_bonus.customLabel>TODO</ResearchSpeedFactor.parts.Reading_bonus.customLabel>
+  
+  <!-- EN: reading bonus -->
+  <RoomReadingBonus.label>TODO</RoomReadingBonus.label>
+  <!-- EN: Provides a bonus to research speed, XP gained from reading, and recreation gained from reading in the same room as the bookcase. This is increased by placing more and higher quality books in the bookcase. -->
+  <RoomReadingBonus.description>TODO</RoomReadingBonus.description>
+  <!-- EN: Reading bonus -->
+  <RoomReadingBonus.parts.Reading_bonus.customLabel>TODO</RoomReadingBonus.parts.Reading_bonus.customLabel>
   
   <!-- EN: surgery success chance factor -->
   <SurgerySuccessChanceFactor.label>ปัจจัยโอกาสในการผ่าตัด</SurgerySuccessChanceFactor.label>
@@ -42,7 +58,7 @@
   
   <!-- EN: trap melee damage -->
   <TrapMeleeDamage.label>กับดักสร้างความเสียหาย</TrapMeleeDamage.label>
-  <!-- EN: How much damage this trap does on average.\n\nThe actual damage in any instance will vary randomly. -->
+  <!-- EN: How much damage this trap does on average per hit. Each trap hits multiple times.\n\nThe actual damage in any instance will vary randomly. -->
   <TrapMeleeDamage.description>ความเสียหายจนาดไหนที่กับดักสร้างโดยเฉลี่ย ส้วนความเสียหายที่เกิดจริงทุกครั้งจะสุ่มค่าไปเรื่อยๆ</TrapMeleeDamage.description>
   
   <!-- EN: trap spring chance -->
@@ -62,7 +78,7 @@
   
   <!-- EN: work to build -->
   <WorkToBuild.label>ต้องทำงานเพื่อก่อสร้าง</WorkToBuild.label>
-  <!-- EN: The base amount of work it takes to build a structure, once all materials are gathered. -->
+  <!-- EN: The base amount of work it takes to build a structure, once all materials are gathered.\n\nThe work required to deconstruct the structure is also based on this. -->
   <WorkToBuild.description>ค่าฐานว่าต้องทำงานขนาดไหนเพื่อจะสร้างไอเท็มนี้ขึ้นมา หลังจากรวบรวมวัตถุดิบทั้งหมด</WorkToBuild.description>
   
 </LanguageData>

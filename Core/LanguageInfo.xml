@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageInfo>
   <friendlyNameNative>ภาษาไทย</friendlyNameNative>
   <friendlyNameEnglish>Thai</friendlyNameEnglish>
@@ -21,4 +21,5 @@
       <creditee>Siwat Kanjanapanitkun</creditee>
     </li>
   </credits>
+  <languageWorkerClass>LanguageWorker_English</languageWorkerClass>
 </LanguageInfo>

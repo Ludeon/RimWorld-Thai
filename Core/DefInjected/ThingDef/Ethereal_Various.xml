@@ -7,6 +7,15 @@
   <!-- EN: explosion -->
   <Explosion.label>ระเบิด</Explosion.label>
   
+  <!-- EN: flying -->
+  <PawnFlyer.label>TODO</PawnFlyer.label>
+  
+  <!-- EN: flying -->
+  <PawnFlyer_Stun.label>TODO</PawnFlyer_Stun.label>
+  
+  <!-- EN: disrupted soil -->
+  <PawnGroundSpawner.label>TODO</PawnGroundSpawner.label>
+  
   <!-- EN: proximity trigger -->
   <RadialTrigger.label>TODO</RadialTrigger.label>
   

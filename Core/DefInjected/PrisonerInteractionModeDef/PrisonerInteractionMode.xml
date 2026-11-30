@@ -11,12 +11,16 @@
   <!-- EN: A warden will execute the prisoner on the spot by cutting. This can affect the mood of other prisoners and colonists. -->
   <Execution.description>ผู้คุมจะประหารนักโทษทันทีโดยการตัด ซึ่งอาจส่งผลต่ออารมณ์ของผู้ต้องขังและชาวอาณานิคมคนอื่นๆ</Execution.description>
   
-  <!-- EN: no interaction -->
+  <!-- EN: maintain only -->
+  <MaintainOnly.label>TODO</MaintainOnly.label>
+  <!-- EN: Just feed the prisoner and provide for their basic needs, without attempting any other interaction. -->
+  <MaintainOnly.description>TODO</MaintainOnly.description>
+  
+  <!-- UNUSED -->
   <NoInteraction.label>ไม่มีปฏิสัมพันธ์</NoInteraction.label>
-  <!-- EN: Wardens will not interact with the prisoner. -->
   <NoInteraction.description>ผู้คุมจะไม่โต้ตอบกับนักโทษ</NoInteraction.description>
   
-  <!-- EN: reduce resistance -->
+  <!-- EN: reduce resistance only -->
   <ReduceResistance.label>ลดแรงต้าน</ReduceResistance.label>
   <!-- EN: If the prisoner still has resistance, wardens will speak to them to reduce it. No recruit attempts will be made. -->
   <ReduceResistance.description>หากผู้ต้องขังยังคงมีการต่อต้าน ผู้คุมจะพูดกับพวกเขาเพื่อลดการต่อต้าน ไม่มีการพยายามสรรหาบุคลากร</ReduceResistance.description>

@@ -7,13 +7,31 @@
   <!-- EN: drop pod (incoming) -->
   <DropPodIncoming.label>กระสวยทิ้งดิ่ง (กำลังตก)</DropPodIncoming.label>
   
+  <!-- EN: drop pod (incoming) -->
+  <DropPodIncomingMechanoidRapid.label>TODO</DropPodIncomingMechanoidRapid.label>
+  
   <!-- EN: drop pod (leaving) -->
   <DropPodLeaving.label>กระสวยทิ้งดิ่ง (กำลังจากไป)</DropPodLeaving.label>
+  
+  <!-- EN: flying creature -->
+  <FlyerArrival.label>TODO</FlyerArrival.label>
+  
+  <!-- EN: flying creature -->
+  <FlyerLeaving.label>TODO</FlyerLeaving.label>
+  
+  <!-- EN: meteorite (incoming) -->
+  <MeteoriteCraterIncoming.label>TODO</MeteoriteCraterIncoming.label>
   
   <!-- EN: meteorite (incoming) -->
   <MeteoriteIncoming.label>อุกกาบาต (กำลังตก)</MeteoriteIncoming.label>
   
   <!-- EN: ship chunk (incoming) -->
   <ShipChunkIncoming.label>ชิ้นส่วนยาน (กำลังตก)</ShipChunkIncoming.label>
+  
+  <!-- EN: ship chunk (incoming) -->
+  <ShipChunkIncoming_SmallExplosion.label>TODO</ShipChunkIncoming_SmallExplosion.label>
+  
+  <!-- EN: shuttle (crashing) -->
+  <ShuttleCrashing.label>TODO</ShuttleCrashing.label>
   
 </LanguageData>

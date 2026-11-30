@@ -9,28 +9,40 @@
   <Bison.tools.head.label>หัว</Bison.tools.head.label>
   <!-- EN: left hoof -->
   <Bison.tools.left_hoof.label>กีบซ้าย</Bison.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Bison.tools.left_hoof.labelNoLocation>TODO</Bison.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Bison.tools.right_hoof.label>กีบขวา</Bison.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Bison.tools.right_hoof.labelNoLocation>TODO</Bison.tools.right_hoof.labelNoLocation>
   
   <!-- EN: boomalope -->
-  <Boomalope.label>บูมมาโลป</Boomalope.label>
+  <Boomalope.label>บูมมาลูบ</Boomalope.label>
   <!-- EN: Engineered for chemicals production, the boomalope grows a large sac of volatile chemicals on its back. Though it is weak and fragile for its size, other animals have learned to avoid it because of the huge explosion it produces when it dies. It can be milked to produce chemfuel - very carefully. -->
-  <Boomalope.description>TODO</Boomalope.description>
+  <Boomalope.description>ถูกตัดต่อพันธุกรรมเพื่อใช้ในงานผลิตสารเคมี บูมมาลูบมีถุงเก็บสารระเหยทางเคมีบนหลังของมัน ถึงอ่อนแอและบอบบางสำหรับขนาดตัวเช่นนี้ แต่สัตว์อื่นๆเรียนรู้จะหลีกเลี่ยงพวกมัน เนื่องจากการระเบิดขนาดใหญ่เมื่อมันตาย, สามารถรีดนมของมันไปใช้ผลิตเชื้อเพลิงเคมีได้ - โปรดระมัดระวัง</Boomalope.description>
   <!-- EN: head -->
   <Boomalope.tools.head.label>หัว</Boomalope.tools.head.label>
   <!-- EN: left hoof -->
   <Boomalope.tools.left_hoof.label>กีบซ้าย</Boomalope.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Boomalope.tools.left_hoof.labelNoLocation>TODO</Boomalope.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Boomalope.tools.right_hoof.label>กีบขวา</Boomalope.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Boomalope.tools.right_hoof.labelNoLocation>TODO</Boomalope.tools.right_hoof.labelNoLocation>
   
   <!-- EN: caribou -->
-  <Caribou.label>กวางคาริบู</Caribou.label>
+  <Caribou.label>กวางแคริบู</Caribou.label>
   <!-- EN: A large member of the deer family, well-adapted to life in cold climates. Caribou can be milked, but refuse to carry packs. -->
-  <Caribou.description>TODO</Caribou.description>
+  <Caribou.description>สมาชิกขนาดใหญ่ของสัตว์ตระกูลกวาง ปรับตัวได้ดีเข้ากับภูมิอากาศหนาวเย็น กวางแคริบูสามารถรีดนมได้ แต่ปฏิเสธที่จะขนของ</Caribou.description>
   <!-- EN: left hoof -->
   <Caribou.tools.left_hoof.label>กีบซ้าย</Caribou.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Caribou.tools.left_hoof.labelNoLocation>TODO</Caribou.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Caribou.tools.right_hoof.label>กีบขวา</Caribou.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Caribou.tools.right_hoof.labelNoLocation>TODO</Caribou.tools.right_hoof.labelNoLocation>
   <!-- EN: head -->
   <Caribou.tools.head.label>หัว</Caribou.tools.head.label>
   
@@ -44,8 +56,12 @@
   <Cow.tools.head.label>หัว</Cow.tools.head.label>
   <!-- EN: left hoof -->
   <Cow.tools.left_hoof.label>กีบซ้าย</Cow.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Cow.tools.left_hoof.labelNoLocation>TODO</Cow.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Cow.tools.right_hoof.label>กีบขวา</Cow.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Cow.tools.right_hoof.labelNoLocation>TODO</Cow.tools.right_hoof.labelNoLocation>
   
   <!-- EN: donkey -->
   <Donkey.label>ลา</Donkey.label>
@@ -55,41 +71,57 @@
   <Donkey.tools.head.label>หัว</Donkey.tools.head.label>
   <!-- EN: left hoof -->
   <Donkey.tools.left_hoof.label>กีบซ้าย</Donkey.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Donkey.tools.left_hoof.labelNoLocation>TODO</Donkey.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Donkey.tools.right_hoof.label>กีบขวา</Donkey.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Donkey.tools.right_hoof.labelNoLocation>TODO</Donkey.tools.right_hoof.labelNoLocation>
   
   <!-- EN: dromedary -->
   <Dromedary.label>อูฐหนอกเดียว</Dromedary.label>
-  <!-- EN: A large land mammal adapted to arid environments. Domesticated since ancient times, its wool and leather are both exceptionally good at insulating against the desert heat, and its milk is quite nourishing. It can be used as a pack animal, but its bouncing gait makes it too uncomfortable to ride for any distance.\n\nBy storing water in its large humps and reclaiming moisture from its breath as it exhales, it can go weeks without drinking.\n\nWhen in a caravan, people can ride dromedaries to increase the caravan's speed. -->
+  <!-- EN: A large land mammal adapted to arid environments. Domesticated since ancient times, its leather is exceptionally good at insulating against the desert heat, and its milk is quite nourishing. It can be used as a pack animal and mount, but its bouncing gait makes it slower to ride than a horse.\n\nBy storing water in its large humps and reclaiming moisture from its breath as it exhales, it can go weeks without drinking.\n\nWhen in a caravan, people can ride dromedaries to increase the caravan's speed. -->
   <Dromedary.description>TODO</Dromedary.description>
   <!-- EN: left hoof -->
   <Dromedary.tools.left_hoof.label>กีบซ้าย</Dromedary.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Dromedary.tools.left_hoof.labelNoLocation>TODO</Dromedary.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Dromedary.tools.right_hoof.label>กีบขวา</Dromedary.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Dromedary.tools.right_hoof.labelNoLocation>TODO</Dromedary.tools.right_hoof.labelNoLocation>
   <!-- EN: head -->
   <Dromedary.tools.head.label>หัว</Dromedary.tools.head.label>
   
   <!-- EN: elephant -->
   <Elephant.label>ช้าง</Elephant.label>
-  <!-- EN: The largest unmodified land animal. Elephants has a long trunk they use to manipulate objects, and sharp tusks they use to gore attackers. A dead elephant's valuable tusks can be recovered by butchering it.\n\nIntelligent creatures with complex social relationships, elephants can be used as pack animals or trained to carry out the most complex of tasks. They live a long time, and are known to remember events and relationships from many decades before. -->
+  <!-- EN: The largest unmodified land animal. Elephants have a long trunk they use to manipulate objects, and sharp tusks they use to gore attackers. A dead elephant's valuable tusks can be recovered by butchering it.\n\nIntelligent creatures with complex social relationships, elephants can be used as pack animals or trained to carry out the most complex of tasks. They live a long time, and are known to remember events and relationships from many decades before. -->
   <Elephant.description>TODO</Elephant.description>
   <!-- EN: tusk -->
   <Elephant.tools.tusk.label>งา</Elephant.tools.tusk.label>
   <!-- EN: left foot -->
-  <Elephant.tools.left_foot.label>กีบซ้าย</Elephant.tools.left_foot.label>
+  <Elephant.tools.left_foot.label>เท้าซ้าย</Elephant.tools.left_foot.label>
+  <!-- EN: foot -->
+  <Elephant.tools.left_foot.labelNoLocation>TODO</Elephant.tools.left_foot.labelNoLocation>
   <!-- EN: right foot -->
-  <Elephant.tools.right_foot.label>กีบขวา</Elephant.tools.right_foot.label>
+  <Elephant.tools.right_foot.label>เท้าขวา</Elephant.tools.right_foot.label>
+  <!-- EN: foot -->
+  <Elephant.tools.right_foot.labelNoLocation>TODO</Elephant.tools.right_foot.labelNoLocation>
   <!-- EN: head -->
   <Elephant.tools.head.label>หัว</Elephant.tools.head.label>
   
   <!-- EN: elk -->
   <Elk.label>กวางเอลก์</Elk.label>
   <!-- EN: A large member of the deer family, well-adapted to life in cold climates. Domesticated elk can be milked, but refuse to carry packs. -->
-  <Elk.description>TODO</Elk.description>
+  <Elk.description>สมาชิกขนาดใหญ่ของสัตว์ตระกูลกวาง ปรับตัวได้ดีเข้ากับภูมิอากาศหนาวเย็น กวางเอลก์เลี้ยงสามารถรีดนมได้ แต่ปฏิเสธที่จะขนของ</Elk.description>
   <!-- EN: left hoof -->
   <Elk.tools.left_hoof.label>กีบซ้าย</Elk.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Elk.tools.left_hoof.labelNoLocation>TODO</Elk.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Elk.tools.right_hoof.label>กีบขวา</Elk.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Elk.tools.right_hoof.labelNoLocation>TODO</Elk.tools.right_hoof.labelNoLocation>
   <!-- EN: head -->
   <Elk.tools.head.label>หัว</Elk.tools.head.label>
   
@@ -110,8 +142,12 @@
   <Horse.tools.head.label>หัว</Horse.tools.head.label>
   <!-- EN: left hoof -->
   <Horse.tools.left_hoof.label>กีบซ้าย</Horse.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Horse.tools.left_hoof.labelNoLocation>TODO</Horse.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Horse.tools.right_hoof.label>กีบขวา</Horse.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Horse.tools.right_hoof.labelNoLocation>TODO</Horse.tools.right_hoof.labelNoLocation>
   
   <!-- EN: muffalo -->
   <Muffalo.label>มัฟฟาโล</Muffalo.label>
@@ -121,8 +157,12 @@
   <Muffalo.tools.head.label>หัว</Muffalo.tools.head.label>
   <!-- EN: left hoof -->
   <Muffalo.tools.left_hoof.label>กีบซ้าย</Muffalo.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Muffalo.tools.left_hoof.labelNoLocation>TODO</Muffalo.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Muffalo.tools.right_hoof.label>กีบขวา</Muffalo.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Muffalo.tools.right_hoof.labelNoLocation>TODO</Muffalo.tools.right_hoof.labelNoLocation>
   
   <!-- EN: rhinoceros -->
   <Rhinoceros.label>แรด</Rhinoceros.label>
@@ -133,7 +173,7 @@
   <!-- EN: horn -->
   <Rhinoceros.tools.horn-1.label>เขา</Rhinoceros.tools.horn-1.label>
   <!-- EN: head -->
-  <Rhinoceros.tools.head.label>TODO</Rhinoceros.tools.head.label>
+  <Rhinoceros.tools.head.label>หัว</Rhinoceros.tools.head.label>
   
   <!-- EN: yak -->
   <Yak.label>จามรี</Yak.label>
@@ -145,7 +185,11 @@
   <Yak.tools.head.label>หัว</Yak.tools.head.label>
   <!-- EN: left hoof -->
   <Yak.tools.left_hoof.label>กีบซ้าย</Yak.tools.left_hoof.label>
+  <!-- EN: hoof -->
+  <Yak.tools.left_hoof.labelNoLocation>TODO</Yak.tools.left_hoof.labelNoLocation>
   <!-- EN: right hoof -->
   <Yak.tools.right_hoof.label>กีบขวา</Yak.tools.right_hoof.label>
+  <!-- EN: hoof -->
+  <Yak.tools.right_hoof.labelNoLocation>TODO</Yak.tools.right_hoof.labelNoLocation>
   
 </LanguageData>

@@ -10,11 +10,11 @@
   <BreakRiskMajor>เสี่ยงสติแตกอย่างมาก</BreakRiskMajor>
   <!-- EN: Extreme break risk -->
   <BreakRiskExtreme>เสี่ยงสติแตกรุนแรง</BreakRiskExtreme>
-  <!-- EN: These colonists are in a poor mood and may have a minor mental break at any time:\n\n{0} -->
+  <!-- EN: These colonists are in a poor mood and may have a minor mental break at any time:\n{0} -->
   <BreakRiskMinorDesc>ชาวนิคมเหล่านี้อารมณ์ไม่ดี และอาจสติแตกเล็กน้อยได้ทุกเวลา:\n\n{0}</BreakRiskMinorDesc>
-  <!-- EN: These colonists are in a very poor mood and may have a major mental break at any time:\n\n{0} -->
+  <!-- EN: These colonists are in a very poor mood and may have a major mental break at any time:\n{0} -->
   <BreakRiskMajorDesc>ชาวนิคมเหล่านี้อารมณ์ไม่ดีมาก และอาจสติแตกอย่างมากได้ทุกเวลา:\n\n{0}</BreakRiskMajorDesc>
-  <!-- EN: These colonists are critically stressed and may have an extreme (and possibly violent) mental break at any moment:\n\n{0} -->
+  <!-- EN: These colonists are critically stressed and may have an extreme (and possibly violent) mental break at any moment:\n{0} -->
   <BreakRiskExtremeDesc>ชาวนิคมเหล่านี้เครียดเข้าขีดอันตราย และอาจสติแตกรุนแรง (และอาจใช้ความรุนแรง) ได้ทุกเมื่อ:\n\n{0}</BreakRiskExtremeDesc>
   <!-- EN: Check these colonists' Needs tab to see what's bothering them.\n\nTo make colonists feel better, you can do things like make them fancy meals, give them more recreation hours per day and nicer recreation objects, place them in beautiful environments, have them drink and smoke, and much more. -->
   <BreakRiskDescEnding>ตรวจสอบแท็บ ความต้องการ ของชาวนิคมเหล่านี้ เพื่อดูว่าอะไรกำลังกวนใจพวกเขาอยู่\n\nในการทำให้พวกชาวนิคมรู้สึกดีขึ้นนั้น คุณสามารถทำอะไรต่าง ๆ อย่างอาหารมื้อหรูให้พวกเขา ให้ชั่วโมงเวลาผ่อนคลายต่อวันกับพวกเขามากขึ้น พร้อมกับสิ่งของนันทนาการที่ดีกว่าเดิม นำพวกเขาไปสภาพแวดล้อมที่สวยงาม ให้พวกเขาได้ดื่มหรือสูบยา และอื่น ๆ อีกมากมาย</BreakRiskDescEnding>
@@ -23,8 +23,10 @@
   <ColonistNeedsRescue>ชาวนิคมต้องการความช่วยเหลือ</ColonistNeedsRescue>
   <!-- EN: Colonists need rescue -->
   <ColonistsNeedRescue>พวกชาวนิคมต้องการความช่วยเหลือ</ColonistsNeedRescue>
-  <!-- EN: These colonists are incapacitated on the ground:\n\n{0}\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then right click on the victim and select Rescue. -->
+  <!-- EN: These colonists are incapacitated on the ground:\n{0}\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then right click on the victim and select Rescue.) -->
   <ColonistsNeedRescueDesc>ชาวนิคมเหล่านี้นอนเคลื่อนไหวไม่ได้อยู่กับพื้น:\n\n{0}\nส่งชาวนิคมคนอื่นเข้าไปช่วยเหลือพวกเขา แล้วขนพวกเขากลับมาที่เตียง\n\n(ในการช่วยเหลือนั้น ให้เลือกชาวนิคมคนอื่น และคลิกขวาไปที่ผู้เคราะห์ร้ายแล้วเลือก ช่วยเหลือ</ColonistsNeedRescueDesc>
+  <!-- EN: These colonists are incapacitated on the ground:\n{0}\n\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then press the left trigger button on the victim and select Rescue.) -->
+  <ColonistsNeedRescueDescController>TODO</ColonistsNeedRescueDescController>
 
   <!-- EN: Need defenses -->
   <NeedDefenses>ต้องการเครื่องป้องกัน</NeedDefenses>
@@ -33,7 +35,7 @@
 
   <!-- EN: Need doctor -->
   <NeedDoctor>ต้องการแพทย์</NeedDoctor>
-  <!-- EN: These colonists need medical care, but you have no healthy colonists assigned as doctors.\n\n{0}\nAssign a healthy colonist to the Doctor work type. If left untreated, wounds may never heal properly and may become permanent. -->
+  <!-- EN: These colonists need medical care, but you have no healthy colonists assigned as doctors.\n{0}\n\nAssign a healthy colonist to the Doctor work type. If left untreated, wounds may never heal properly and may become permanent. -->
   <NeedDoctorDesc>ชาวนิคมเหล่านี้ต้องได้รับการรักษาพยาบาล แต่คุณไม่มีชาวนิคมที่สุขภาพสมบูรณ์คนไหน กำหนดหน้าที่ไว้เป็นแพทย์เลย\n\n{0}\nกำหนดชาวนิคมสุขภาพสมบูรณ์ไปประเภทการทำงาน แพทย์ หากไม่ได้รับการรักษา บาดแผลอาจไม่ฟื้นฟูอย่างสมบูรณ์แล้วอาจกลายเป็นแผลเป็นถาวรได้</NeedDoctorDesc>
 
   <!-- EN: Need miner -->
@@ -68,34 +70,29 @@
   <!-- EN: A colonist is left unburied.\n\nThis may negatively affect your colonists' mood. -->
   <AlertColonistLeftUnburiedDesc>มีชาวนิคมที่ยังไม่ได้นำไปฝัง\n\nมันอาจส่งผลกระทบในแง่ลบต่ออารมณ์ของชาวนิคมคุณได้</AlertColonistLeftUnburiedDesc>
 
-  <!-- EN: Hunter lacks ranged weapon -->
-  <HunterLacksWeapon>พรานขาดอาวุธระยะไกล</HunterLacksWeapon>
-  <!-- EN: A colonist is assigned as a hunter but does not have a ranged weapon.\n\nThey will not hunt until they are carrying a ranged weapon. -->
-  <HunterLacksWeaponDesc>มีชาวนิคมถูกกำหนดให้เป็นพราน แต่กลับไม่มีอาวุธระยะไกล\n\nพวกเขาจะไม่ออกล่าจนกว่าจะได้ถืออาวุธระยะไกลไว้</HunterLacksWeaponDesc>
-
   <!-- EN: Tattered apparel -->
   <AlertTatteredApparel>เสื้อผ้าขาด</AlertTatteredApparel>
-  <!-- EN: These colonists are wearing tattered apparel, which is making them sad:\n\n{0}\nGet them some apparel that isn't so badly damaged.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
+  <!-- EN: These colonists are wearing tattered apparel, which is making them sad:\n{0}\n\nGet them some apparel that isn't so badly damaged.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
   <AlertTatteredApparelDesc>ชาวนิคมเหล่านี้สวมใส่เสื้อผ้าขาด ซึ่งมันทำให้พวกเขารู้สึกเศร้าใจ:\n\n{0}\nไปหาเสื้อผ้าที่ไม่เสียหายจนเกินไปมาให้พวกเขา\n\nคุณสามารถตัดเย็บเสื้อผ้าได้ที่จุดประกอบหรือโต๊ะตัดเย็บ หรือไปซื้อมันจากผู้ค้าก็ได้</AlertTatteredApparelDesc>
 
   <!-- EN: Unhappy nudity -->
   <AlertUnhappyNudity>เปลือยไม่ชอบ</AlertUnhappyNudity>
-  <!-- EN: These colonists are nude and not happy about it:\n\n{0}\nGet them some clothes.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
+  <!-- EN: These colonists are nude and not happy about it:\n{0}\n\nGet them some clothes.\n\nYou can tailor apparel at a crafting spot or tailoring table, or buy it from traders. -->
   <AlertUnhappyNudityDesc>ชาวนิคมเหล่านี้เปลือยกายและไม่ชอบเลยที่เป็นอย่างนั้น:\n\n{0}\nไปหาเสื้อผ้ามาให้พวกเขาใส่\n\nคุณสามารถตัดเย็บเสื้อผ้าได้ที่จุดประกอบหรือโต๊ะตัดเย็บ หรือไปซื้อมันจากผู้ค้าก็ได้</AlertUnhappyNudityDesc>
 
   <!-- EN: Starvation -->
   <Starvation>อดอยาก</Starvation>
-  <!-- EN: These colonists are starving:\n\n{0}\nGet them some food. -->
+  <!-- EN: These colonists are starving:\n{0}\n\nGet them some food. -->
   <StarvationDesc>ชาวนิคมเหล่านี้กำลังอดอยาก:\n\n{0}\nไปหาอาหารให้พวกเขากิน</StarvationDesc>
 
   <!-- EN: Animal starvation -->
   <StarvationAnimals>สัตว์อดอยาก</StarvationAnimals>
-  <!-- EN: These colony animals are starving:\n\n{0}\nGet them some food. -->
+  <!-- EN: These colony animals are starving:\n{0}\n\nGet them some food. -->
   <StarvationAnimalsDesc>สัตว์นิคมเหล่านี้กำลังอดอยาก:\n\n{0}\nไปหาอาหารให้พวกมันกิน</StarvationAnimalsDesc>
 
   <!-- EN: Exhaustion -->
   <Exhaustion>หมดแรง</Exhaustion>
-  <!-- EN: These colonists are exhausted and need rest:\n\n{0}\nGet them some rest. They'll need a bed marked for colonist use. Also, make sure they're not drafted. -->
+  <!-- EN: These colonists are exhausted and need rest:\n{0}\n\nGet them some rest. They'll need a bed marked for colonist use. Also, make sure they're not drafted. -->
   <ExhaustionDesc>ชาวนิคมเหล่านี้หมดแรงและต้องการพักผ่อน:\n\n{0}\nให้พวกเขาได้พักผ่อนบ้าง พวกเขาจะต้องใช้เตียงที่ระบุไว้ให้ชาวนิคมใช้งาน และดูให้แน่ใจด้วยว่าพวกเขาไม่ได้ถูกเกณฑ์อยู่</ExhaustionDesc>
 
   <!-- EN: Need food hopper -->
@@ -123,13 +120,17 @@
 
   <!-- EN: Boredom -->
   <Boredom>เบื่อหน่าย</Boredom>
-  <!-- EN: These people are either in need of recreation or are assigned to recreation, but are bored of every available source of recreation:\n\n{0}\n\nGet them some more recreation variety.\n\nCurrently available recreation types for {PAWN_labelShort}:\n\n{2} -->
+  <!-- EN: These people are either in need of recreation or are assigned to recreation, but are bored of every available source of recreation:\n\n{0}\n\nGet them some more recreation variety.\n\nCurrently available recreation types for {PAWN_labelShort}:\n{2} -->
   <BoredomDesc>คนเหล่านี้ถ้าไม่มีความต้องการทำกิจกรรมนันทนาการก็กำหนดเวลานันทนาการไว้แล้ว แต่เบื่อหน่ายกับแหล่งนันทนาการที่มีอยู่ทั้งหมด:\n\n{0}\n\nไปสร้างความหลากหลายทางนันทนาการเพิ่มขึ้นมาอีก\n\nประเภทนันทนาการที่มีอยู่ตอนนี้สำหรับ {PAWN_labelShort}:\n\n{2}</BoredomDesc>
 
   <!-- EN: Need batteries -->
   <NeedBatteries>ต้องการแบตเตอรี่</NeedBatteries>
-  <!-- EN: You have a solar or wind generator, but no batteries. This means you'll lose power every time the sun goes down or the wind calms.\n\nBuild a battery or two to guarantee sustained power. -->
+  <!-- EN: You have a solar or wind generator, but no batteries. You'll lose power every time the sun goes down or the wind calms. -->
   <NeedBatteriesDesc>คุณมีแผงโซล่าหรือกังหันลมผลิตไฟฟ้า แต่ไม่มีแบตเตอรี่ มันหมายความว่าคุณจะเสียพลังงานทุกครั้งที่พระอาทิตย์ตกหรือลมสงบ\n\nสร้างแบตเตอรี่สักก้อนสองก้อนเพื่อให้ได้พลังงานที่ต่อเนื่อง</NeedBatteriesDesc>
+  <!-- EN: Build a battery or two to guarantee sustained power. -->
+  <NeedBatteriesResearchedDesc>TODO</NeedBatteriesResearchedDesc>
+  <!-- EN: Research batteries and build a couple to guarantee sustained power. -->
+  <NeedBatteriesNotResearchedDesc>TODO</NeedBatteriesNotResearchedDesc>
 
   <!-- EN: Brawler has ranged weapon -->
   <BrawlerHasRangedWeapon>นักมวยถืออาวุธระยะไกล</BrawlerHasRangedWeapon>
@@ -143,32 +144,36 @@
 
   <!-- EN: Need research project -->
   <NeedResearchProject>ต้องการงานวิจัย</NeedResearchProject>
-  <!-- EN: You have the equipment to do research but have not selected a project.\n\nOpen the research menu and select a project. -->
+  <!-- EN: You have the equipment to do research but have not selected a project.\n\n(Click to open the research menu.) -->
   <NeedResearchProjectDesc>คุณมีอุปกรณ์สำหรับทำการวิจัย แต่ยังไม่ได้เลือกงาน\n\nไปเปิดเมนูวิจัยแล้วเลือกงาน</NeedResearchProjectDesc>
 
+  <!-- EN: 1 colonist idle -->
+  <ColonistIdle>TODO</ColonistIdle>
   <!-- EN: {0} colonists idle -->
   <ColonistsIdle>ชาวนิคม {0} คนว่าง</ColonistsIdle>
-  <!-- EN: These colonists are wandering idly:\n\n{0}\nYou should probably find them something productive to do. -->
+  <!-- EN: These colonists are wandering idly:\n{0}\n\nYou should probably find them something productive to do. -->
   <ColonistsIdleDesc>ชาวนิคมเหล่านี้ร่อนเร่ ไม่มีอะไรทำ:\n\n{0}\nคุณก็คงควรที่จะหาอะไรที่เป็นประโยชน์ให้พวกเขาทำนะ</ColonistsIdleDesc>
   
   <!-- EN: Caravan idle -->
   <CaravanIdle>คาราวานว่าง</CaravanIdle>
-  <!-- EN: These caravans are waiting for you to set their next destination:\n\n{0} -->
+  <!-- EN: These caravans are waiting for you to set their next destination:\n{0} -->
   <CaravanIdleDesc>กองคาราวานเหล่านี้กำลังรอให้คุณตั้งจุดหมายปลายทางต่อไปของพวกเขา:\n\n{0}</CaravanIdleDesc>
 
-  <!-- EN: Colonist needs treatment -->
+  <!-- EN: Medical treatment needed -->
   <ColonistNeedsTreatment>ชาวนิคมต้องการได้รับการรักษา</ColonistNeedsTreatment>
-  <!-- EN: These colonists need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n\n{0}\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded colonists and right-click on the medical bed to make them a patient.) -->
+  <!-- EN: These people need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n{0}\n\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded person and right-click on the medical bed to make them a patient.) -->
   <ColonistNeedsTreatmentDesc>ชาวนิคมเหล่านี้ต้องการได้รับการรักษาพยาบาล ถ้าไม่เช่นนั้น พวกเขาอาจตายบาดแผลของพวกเขา หรือบาดแผลของพวกเขาอาจกลายเป็นแผลเป็นถาวรก็ได้\n\n{0}\nรักษาพวกเขาโดยส่งพวกเขาไปที่เตียงผู้ป่วย\n\n(อันดับแรก กำหนดเตียงผู้ป่วยโดยเลือกเตียง แล้วเปลี่ยนมันเป็นเตียงผู้ป่วย แล้วเลือกชาวนิคมที่บาดเจ็บ แล้วคลิกขวาที่เตียงผู้ป่วยเพื่อให้พวกเขาไปเป็นคนไข้)</ColonistNeedsTreatmentDesc>
+  <!-- EN: These people need medical treatment. Without it, they may die of their wounds, or their wounds may become permanent.\n{0}\n\nTreat them by sending them to a medical bed.\n\n(First, assign a medical bed by selecting it and toggling it into a medical bed. Then, select the wounded person and press the left trigger button on the medical bed to make them a patient.) -->
+  <ColonistNeedsTreatmentDescController>TODO</ColonistNeedsTreatmentDescController>
 
   <!-- EN: Hypothermia -->
   <AlertHypothermia>ภาวะตัวเย็นเกิน</AlertHypothermia>
-  <!-- EN: These colonists are suffering from hypothermia:\n\n{0}\nMake sure their clothing is appropriate for the season and that indoor spaces are properly heated. -->
+  <!-- EN: These colonists are suffering from hypothermia:\n{0}\n\nMake sure their clothing is appropriate for the season and that indoor spaces are properly heated. -->
   <AlertHypothermiaDesc>ชาวนิคมเหล่านี้ตัวเย็นเกิน:\n\n{0}\nดูให้แน่ใจว่าเสื้อผ้าของพวกเขาเหมาะกับฤดูกาล และพื้นที่ภายในอาคารนั้นได้รับการอุ่นอย่างเหมาะสม</AlertHypothermiaDesc>
   
   <!-- EN: {0} patients await medical operation -->
   <PatientsAwaitingMedicalOperation>ผู้ป่วย {0} คนกำลังรอผ่าตัด</PatientsAwaitingMedicalOperation>
-  <!-- EN: These patients await medical operation:\n\n{0}\nMake sure you have all necessary medical tools and a free doctor available. -->
+  <!-- EN: These patients await medical operation:\n{0}\n\nMake sure you have all necessary medical tools and a free doctor available. -->
   <PatientsAwaitingMedicalOperationDesc>ผู้ป่วยเหล่านี้กำลังรอผ่าตัด:\n\n{0}\nดูให้แน่ใจว่าคุณมีเครื่องมือแพทย์ที่จำเป็นทั้งหมดครบถ้วน กับมีแพทย์ที่ว่างด้วย</PatientsAwaitingMedicalOperationDesc>
 
   <!-- EN: Fire! -->
@@ -178,15 +183,25 @@
 
   <!-- EN: Medical emergency -->
   <PawnsWithLifeThreateningDisease>เจ็บป่วยฉุกเฉิน</PawnsWithLifeThreateningDisease>
-  <!-- EN: People are at risk of death because of severe illness:\n\n{0}\nMake sure that they get the best medical care possible. -->
+  <!-- EN: People are at risk of death because of severe illness:\n{0}\n\nMake sure that they get the best medical care possible. -->
   <PawnsWithLifeThreateningDiseaseDesc>มีคนเสี่ยงต่อการเสียชีวิตจากการเจ็บป่วยรุนแรง:\n\n{0}\nดูให้แน่ใจว่าพวกเขาได้รับการรักษาพยาบาลที่ดีที่สุดเท่าที่จะทำได้</PawnsWithLifeThreateningDiseaseDesc>
-  <!-- EN: People are at risk for death because of severe illness:\n\n{0}\nIf possible, consider amputating or replacing infected limbs in order to keep colonists alive. -->
+  <!-- EN: People are at risk for death because of severe illness:\n{0}\n\nIf possible, consider amputating or replacing infected limbs in order to keep colonists alive. -->
   <PawnsWithLifeThreateningDiseaseAmputationDesc>มีคนเสี่ยงต่อการเสียชีวิตจากการเจ็บป่วยรุนแรง:\n\n{0}\nถ้าเป็นไปได้ ควรพิจารณาตัดหรือเปลี่ยนส่วนที่ติดเชื้อออกเพื่อรักษาชีวิตของชาวนิคมไว้</PawnsWithLifeThreateningDiseaseAmputationDesc>
 
   <!-- EN: Billiards needs space -->
   <BilliardsNeedsSpace>โต๊ะบิลเลียดต้องการพื้นที่</BilliardsNeedsSpace>
   <!-- EN: One of your billiards table is adjacent to an obstruction that will prevent colonists from using it.\n\nA billiards table needs clear space around it on all sides to be usable. -->
   <BilliardsNeedsSpaceDesc>โต๊ะบิลเลียดของคุณตัวหนึ่งอยู่ติดกับสิ่งกีดขวางที่ทำให้ชาวนิคมไม่สามารถใช้มันได้\n\nโต๊ะบิลเลียดต้องใช้พื้นที่ว่างรอบด้านทั้งหมดของมันในการใช้งาน</BilliardsNeedsSpaceDesc>
+
+  <!-- EN: Chess table needs chairs -->
+  <ChessTablesNeedChairs>TODO</ChessTablesNeedChairs>
+  <!-- EN: One of your chess tables does not have any adjacent chairs.\n\nBuild adjacent chairs or stools to allow your colonists to use the chess table. Up to two people can use a chess table at once. -->
+  <ChessTablesNeedChairsDesc>TODO</ChessTablesNeedChairsDesc>
+
+  <!-- EN: Poker table needs chairs -->
+  <PokerTablesNeedChairs>TODO</PokerTablesNeedChairs>
+  <!-- EN: One of your poker tables does not have any adjacent chairs.\n\nBuild adjacent chairs or stools to allow your colonists to use the poker table. Up to eight people can use a poker table at once. -->
+  <PokerTablesNeedChairsDesc>TODO</PokerTablesNeedChairsDesc>
 
   <!-- EN: Hunter has shield and ranged weapon -->
   <HunterHasShieldAndRangedWeapon>พรานมีเกราะกับอาวุธระยะไกล</HunterHasShieldAndRangedWeapon>
@@ -214,24 +229,24 @@
 
   <!-- EN: Heatstroke -->
   <AlertHeatstroke>โรคลมแดด</AlertHeatstroke>
-  <!-- EN: The following people are suffering from heatstroke:\n\n{0}\nGet them to a cooler area. You can cool down rooms with passive coolers or electrical coolers. Deep underground spaces are also naturally cool, if separated from the outdoors by a door. -->
+  <!-- EN: The following people are suffering from heatstroke:\n{0}\n\nGet them to a cooler area. You can cool down rooms with passive coolers or electrical coolers. Deep underground spaces are also naturally cool, if separated from the outdoors by a door. -->
   <AlertHeatstrokeDesc>ผู้คนเหล่านี้เป็นลมแดด:\n\n{0}\nพาพวกเขาไปที่ ๆ เย็นกว่า คุณสามารถทำให้ห้องเย็นลงได้ด้วยคูลเลอร์เฉื่อยหรือคูลเลอร์ไฟฟ้า พื้นที่ลึกลงไปใต้ดินนั้นเย็นโดยธรรมชาติ หากมีประตูคั่นแยกออกจากภายนอกไว้</AlertHeatstrokeDesc>
 
   <!-- EN: Guest unhappy -->
   <QuestPartMoodBelowThreshold>แขกไม่พอใจ</QuestPartMoodBelowThreshold>
-  <!-- EN: The quest {0} requires you to keep this person in a good mood. However, their mood is poor. Take some action to make them feel better:\n\n{1} -->
+  <!-- EN: The quest {0} requires you to keep this person in a good mood. However, their mood is poor. Take some action to make them feel better:\n{1} -->
   <QuestPartMoodBelowThresholdDesc>เควส {0} ต้องการให้คุณรักษาอารมณ์ของคนคนนี้ไว้ให้ดี แต่ว่าอารมณ์ของเขาไม่ดี ไปทำอะไรสักอย่างให้เขารู้สึกดีขึ้น:\n\n{1}</QuestPartMoodBelowThresholdDesc>
   
   <!-- EN: Shuttle leaving in {0} -->
   <QuestPartShuttleLeaveDelay>ยานกระสวยออกบินใน {0}</QuestPartShuttleLeaveDelay>
-  <!-- EN: The shuttle will leave in {1}. The quest {0} requires you to load the following people or items onto the shuttle before it leaves:\n\n{2} -->
+  <!-- EN: The shuttle will leave in {1}. The quest {0} requires you to load the following people or items onto the shuttle before it leaves:\n{2} -->
   <QuestPartShuttleLeaveDelayDesc>ยานกระสวยจะออกบินใน {1} เควส {0} ต้องการให้คุณบรรจุคนหรือสิ่งของต่อไปนี้ขึ้นยานกระสวยก่อนที่มันจะบินออก:\n\n{2}</QuestPartShuttleLeaveDelayDesc>
   <!-- EN: The shuttle will leave in {0}. -->
   <QuestPartShuttleLeaveDelayDescHidden>ยานกระสวยจะออกบินใน {0}</QuestPartShuttleLeaveDelayDescHidden>
 
   <!-- EN: Shuttle arriving in {0} -->
   <QuestPartShuttleArriveDelay>ยานกระสวยมาถึงใน {0}</QuestPartShuttleArriveDelay>
-  <!-- EN: A shuttle will arrive in {1}. The quest {0} requires you to load the following people or items onto the shuttle before it leaves:\n\n{2} -->
+  <!-- EN: A shuttle will arrive in {1}. The quest {0} requires you to load the following people or items onto the shuttle before it leaves:\n{2} -->
   <QuestPartShuttleArriveDelayDesc>ยานกระสวยจะมาถึงใน {1} เควส {0} ต้องการให้คุณบรรจุคนหรือสิ่งของต่อไปนี้ขึ้นยานกระสวยก่อนที่มันจะบินออก:\n\n{2}</QuestPartShuttleArriveDelayDesc>
   <!-- EN: A shuttle will arrive in {0}. -->
   <QuestPartShuttleArriveDelayDescHidden>ยานกระสวยจะมาถึงใน {0}</QuestPartShuttleArriveDelayDescHidden>
@@ -262,31 +277,37 @@
 
   <!-- EN: Pen needed -->
   <AlertAnimalPenNeeded>TODO</AlertAnimalPenNeeded>
-  <!-- EN: Some of your tame animals are roamers. If not kept in an animal pen, they will wander away. -->
+  <!-- EN: Some of your tame animals are roamers. If not kept in a pen or roped to a caravan hitching spot, they will wander away. -->
   <AlertAnimalPenNeededDesc>TODO</AlertAnimalPenNeededDesc>
   <!-- EN: You do not have any handlers to take animals to a pen.\n\nAssign a colonist to the Handling work type. -->
   <AlertAnimalPenNeededNoHandlers>TODO</AlertAnimalPenNeededNoHandlers>
-  <!-- EN: None of your assigned handlers have the required animals skill needed to take the following animals to a pen. -->
-  <AlertAnimalPenNeededLowSkillHandlers>TODO</AlertAnimalPenNeededLowSkillHandlers>
-  <!-- EN: needs {MINSKILL}, {HANDLER_labelShort} has {BESTSKILL} -->
-  <AlertAnimalPenNeededLowSkillHandlersDetail>TODO</AlertAnimalPenNeededLowSkillHandlersDetail>
   <!-- EN: Create an animal pen by building a pen marker inside a fenced, barricaded, or walled area. Select the pen marker to see which animals it accepts and how many its pen can support.\n\nYour animal handlers will bring animals to their assigned pen automatically.\n\nA pen needs a door or gate to admit animals. -->
   <AlertAnimalPenNeededDescExplanation>TODO</AlertAnimalPenNeededDescExplanation>
-
+  
   <!-- EN: Pen not enclosed -->
   <AlertAnimalPenNotEnclosed>TODO</AlertAnimalPenNotEnclosed>
   <!-- EN: An animal pen marker is not enclosed.\n\nEnclose the pen using fences, barricades, gates, walls, or doors to prevent animals from wandering out.\n\nIf you have only unenclosed pen markers, your handlers can still lead wandering animals back home - but this must be repeated from time to time when the animals wander away once again. -->
   <AlertAnimalPenNotEnclosedDesc>TODO</AlertAnimalPenNotEnclosedDesc>
 
+  <!-- EN: {ANIMAL_labelShort} in animal pen -->
+  <AlertPredatorInAnimalPen>TODO</AlertPredatorInAnimalPen>
+  <!-- EN: A predatory {ANIMAL_labelShort} has wandered into an animal pen.\n\nIt may decide to hunt your animals.\n\nYou can kill it, or wait and hope it leaves. -->
+  <AlertPredatorInAnimalPenDesc>TODO</AlertPredatorInAnimalPenDesc>
+
   <!-- EN: Animal wandering away -->
   <AlertAnimalIsRoaming>TODO</AlertAnimalIsRoaming>
-  <!-- EN: Some of your tame animals are roamers and have started to wander. If they reach the edge of the map, they will eventually leave.\n\nIf you have an enclosed animal pen, your animal handlers can bring the animal back. Animals in an animal pen will not roam.\n\nThe following animals are roaming:\n\n{0} -->
+  <!-- EN: Some of your tame animals are roamers and have started to wander. If they reach the edge of the map, they will eventually leave.\n\nIf you have an enclosed animal pen, your animal handlers can bring the animal back. Animals in an animal pen will not roam.\n\nThe following animals are roaming:\n{0} -->
   <AlertAnimalIsRoamingDesc>TODO</AlertAnimalIsRoamingDesc>
 
   <!-- EN: Hungry pen animals -->
   <AlertPennedAnimalHungry>TODO</AlertPennedAnimalHungry>
-  <!-- EN: Some of your penned animals are hungry.\n\nSelect a pen marker and use the Food tab to see more detail.\n\nGrass-eating animals may need a larger pen to provide enough grass. Other animals may need to be supplied with haygrass or similar food using a stockpile.\n\nThe following penned animals are hungry:\n\n{0} -->
+  <!-- EN: Some of your penned animals are hungry.\n\nSelect a pen marker and use the Food tab to see more detail.\n\nGrass-eating animals may need a larger pen to provide enough grass. Other animals may need to be supplied with haygrass or similar food using a stockpile.\n\nThe following penned animals are hungry:\n{0} -->
   <AlertPennedAnimalHungryDesc>TODO</AlertPennedAnimalHungryDesc>
+
+  <!-- EN: Hungry hitched animal -->
+  <AlertHitchedAnimalHungryNoFood>TODO</AlertHitchedAnimalHungryNoFood>
+  <!-- EN: Some animals tied to hitching spots are hungry. There may not be any suitable food within their reach.\n\nBring them food, or remove the hitching spot so they can find food on their own.\n\nThe following hitched animals are hungry:\n{0} -->
+  <AlertHitchedAnimalHungryNoFoodDesc>TODO</AlertHitchedAnimalHungryNoFoodDesc>
 
   <!-- EN: Raids arriving in {0} -->
   <AlertTimedRaidsArrivingIn>TODO</AlertTimedRaidsArrivingIn>
@@ -297,7 +318,21 @@
 
   <!-- EN: Faction will become hostile if you stay -->
   <FactionWillBecomeHostileIfNotLeavingWithin>TODO</FactionWillBecomeHostileIfNotLeavingWithin>
-  <!-- EN: These factions will become hostile if you stay for longer at their settlement or outpost:\n\n{0} -->
+  <!-- EN: These factions will become hostile if you stay for longer at their settlement or outpost:\n{0} -->
   <FactionWillBecomeHostileIfNotLeavingWithinDesc>TODO</FactionWillBecomeHostileIfNotLeavingWithinDesc>
+
+  <!-- EN: {0} trees dying -->
+  <AlertMinifiedTreeAboutToDie>TODO</AlertMinifiedTreeAboutToDie>
+  <!-- EN: {0} extracted trees are going to die is less than a day. This will make some colonists unhappy because of their beliefs.\n\nYou can prevent this by replanting these trees. -->
+  <AlertMinifiedTreeAboutToDieDesc>TODO</AlertMinifiedTreeAboutToDieDesc>
+
+  <!-- EN: Need research bench -->
+  <NeedResearchBench>TODO</NeedResearchBench>
+  <!-- EN: You have an active research project '{0}'. This project requires you to build {1}. -->
+  <NeedResearchBenchDesc>TODO</NeedResearchBenchDesc>
+  
+  <!-- UNUSED -->
+  <HunterLacksWeapon>พรานขาดอาวุธระยะไกล</HunterLacksWeapon>
+  <HunterLacksWeaponDesc>มีชาวนิคมถูกกำหนดให้เป็นพราน แต่กลับไม่มีอาวุธระยะไกล\n\nพวกเขาจะไม่ออกล่าจนกว่าจะได้ถืออาวุธระยะไกลไว้</HunterLacksWeaponDesc>
 
 </LanguageData>

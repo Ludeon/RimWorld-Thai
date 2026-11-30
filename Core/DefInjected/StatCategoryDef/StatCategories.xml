@@ -7,6 +7,9 @@
   <!-- EN: animal productivity -->
   <AnimalProductivity.label>ผลผลิตสัตว์</AnimalProductivity.label>
   
+  <!-- EN: animal -->
+  <Animals.label>TODO</Animals.label>
+  
   <!-- EN: Apparel -->
   <Apparel.label>เครื่องนุ่งห่ม</Apparel.label>
   
@@ -43,8 +46,14 @@
   <!-- EN: Offsets when equipped -->
   <EquippedStatOffsets.label>หักล้างเมื่อสวมใส่</EquippedStatOffsets.label>
   
+  <!-- EN: Genetics -->
+  <Genetics.label>TODO</Genetics.label>
+  
   <!-- EN: Implant -->
   <Implant.label>ปลูกฝัง</Implant.label>
+  
+  <!-- EN: Mechanoid -->
+  <Mechanoid.label>TODO</Mechanoid.label>
   
   <!-- EN: Meditation -->
   <Meditation.label>การทำสมาธิ</Meditation.label>
@@ -52,14 +61,29 @@
   <!-- EN: Combat -->
   <PawnCombat.label>ต่อสู้</PawnCombat.label>
   
+  <!-- EN: Food -->
+  <PawnFood.label>TODO</PawnFood.label>
+  
+  <!-- EN: Health -->
+  <PawnHealth.label>TODO</PawnHealth.label>
+  
   <!-- EN: Misc -->
   <PawnMisc.label>เบ็ดเตล็ด</PawnMisc.label>
+  
+  <!-- EN: Psyfocus -->
+  <PawnPsyfocus.label>TODO</PawnPsyfocus.label>
+  
+  <!-- EN: Resistances and sensitivities -->
+  <PawnResistances.label>TODO</PawnResistances.label>
   
   <!-- EN: Social -->
   <PawnSocial.label>สังคม</PawnSocial.label>
   
   <!-- EN: Work -->
   <PawnWork.label>ทำงาน</PawnWork.label>
+  
+  <!-- EN: content source -->
+  <Source.label>TODO</Source.label>
   
   <!-- EN: Multipliers when equipment made of this -->
   <StuffOfEquipmentStatFactors.label>ทวีคูณเมื่อนำไปใช้สร้างอุปกรณ์</StuffOfEquipmentStatFactors.label>
@@ -78,5 +102,11 @@
   
   <!-- EN: Weapon -->
   <Weapon.label>อาวุธ</Weapon.label>
+  
+  <!-- EN: Weapon (melee) -->
+  <Weapon_Melee.label>TODO</Weapon_Melee.label>
+  
+  <!-- EN: Weapon (ranged) -->
+  <Weapon_Ranged.label>TODO</Weapon_Ranged.label>
   
 </LanguageData>

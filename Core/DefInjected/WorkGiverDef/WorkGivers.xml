@@ -64,6 +64,13 @@
   <!-- EN: remove floor -->
   <ConstructRemoveFloors.verb>เอาพื้นออก</ConstructRemoveFloors.verb>
   
+  <!-- EN: remove foundation -->
+  <ConstructRemoveFoundations.label>TODO</ConstructRemoveFoundations.label>
+  <!-- EN: removing foundation -->
+  <ConstructRemoveFoundations.gerund>TODO</ConstructRemoveFoundations.gerund>
+  <!-- EN: remove foundation -->
+  <ConstructRemoveFoundations.verb>TODO</ConstructRemoveFoundations.verb>
+  
   <!-- EN: smooth floors -->
   <ConstructSmoothFloors.label>ขัดพื้นให้เรียบ</ConstructSmoothFloors.label>
   <!-- EN: smoothing -->
@@ -92,6 +99,13 @@
   <!-- EN: deconstruct -->
   <Deconstruct.verb>รื้อ</Deconstruct.verb>
   
+  <!-- EN: deconstruct structures for blueprints -->
+  <DeconstructForBlueprint.label>TODO</DeconstructForBlueprint.label>
+  <!-- EN: deconstructing -->
+  <DeconstructForBlueprint.gerund>TODO</DeconstructForBlueprint.gerund>
+  <!-- EN: deconstruct -->
+  <DeconstructForBlueprint.verb>TODO</DeconstructForBlueprint.verb>
+  
   <!-- EN: deliver food to prisoners -->
   <DeliverFoodToPrisoner.label>นำอาหารไปให้นักโทษ</DeliverFoodToPrisoner.label>
   <!-- EN: delivering food for -->
@@ -117,42 +131,42 @@
   <DoBillsBrew.label>ต้มเหล้า</DoBillsBrew.label>
   <!-- EN: brewing at -->
   <DoBillsBrew.gerund>กำลังต้ม</DoBillsBrew.gerund>
-  <!-- EN: brew -->
+  <!-- EN: brew at -->
   <DoBillsBrew.verb>ต้ม</DoBillsBrew.verb>
   
   <!-- EN: butcher creatures -->
   <DoBillsButcherFlesh.label>แล่เนื้อสัตว์</DoBillsButcherFlesh.label>
   <!-- EN: butchering at -->
   <DoBillsButcherFlesh.gerund>กำลังแล่</DoBillsButcherFlesh.gerund>
-  <!-- EN: butcher -->
+  <!-- EN: butcher at -->
   <DoBillsButcherFlesh.verb>แล่</DoBillsButcherFlesh.verb>
   
   <!-- EN: cook meals at stove -->
   <DoBillsCook.label>ปรุงมื้ออาหารที่เตา</DoBillsCook.label>
   <!-- EN: cooking at -->
   <DoBillsCook.gerund>กำลังปรุง</DoBillsCook.gerund>
-  <!-- EN: cook -->
+  <!-- EN: cook at -->
   <DoBillsCook.verb>ปรุง</DoBillsCook.verb>
   
   <!-- EN: cook meals at campfire -->
   <DoBillsCookCampfire.label>ปรุงมื้ออาหารที่กองไฟ</DoBillsCookCampfire.label>
   <!-- EN: cooking at -->
   <DoBillsCookCampfire.gerund>กำลังปรุง</DoBillsCookCampfire.gerund>
-  <!-- EN: cook -->
+  <!-- EN: cook at -->
   <DoBillsCookCampfire.verb>ปรุง</DoBillsCookCampfire.verb>
   
   <!-- EN: do cremation bills -->
   <DoBillsCremate.label>ทำตามใบสั่งฌาปนกิจ</DoBillsCremate.label>
   <!-- EN: cremating at -->
   <DoBillsCremate.gerund>กำลังฌาปนกิจ</DoBillsCremate.gerund>
-  <!-- EN: cremate -->
+  <!-- EN: cremate at -->
   <DoBillsCremate.verb>ฌาปนกิจ</DoBillsCremate.verb>
   
   <!-- EN: fabricate things -->
   <DoBillsFabricationBench.label>ประดิษฐ์สิ่งของ</DoBillsFabricationBench.label>
   <!-- EN: fabricating things at -->
   <DoBillsFabricationBench.gerund>กำลังประดิษฐ์</DoBillsFabricationBench.gerund>
-  <!-- EN: fabricating things -->
+  <!-- EN: fabricate things at -->
   <DoBillsFabricationBench.verb>ประดิษฐ์ของ</DoBillsFabricationBench.verb>
   
   <!-- EN: do bills at campfire -->
@@ -166,21 +180,21 @@
   <DoBillsMachiningTable.label>ทำตามใบสั่งที่โต๊ะเครื่องกลไก</DoBillsMachiningTable.label>
   <!-- EN: working at -->
   <DoBillsMachiningTable.gerund>กำลังทำ</DoBillsMachiningTable.gerund>
-  <!-- EN: work -->
+  <!-- EN: work at -->
   <DoBillsMachiningTable.verb>ทำงาน</DoBillsMachiningTable.verb>
   
   <!-- EN: make apparel -->
   <DoBillsMakeApparel.label>ตัดเย็บเสื้อผ้า</DoBillsMakeApparel.label>
   <!-- EN: tailoring at -->
   <DoBillsMakeApparel.gerund>กำลังเย็บ</DoBillsMakeApparel.gerund>
-  <!-- EN: tailor -->
+  <!-- EN: tailor at -->
   <DoBillsMakeApparel.verb>ตัดเย็บ</DoBillsMakeApparel.verb>
   
   <!-- EN: make weapons -->
   <DoBillsMakeWeapons.label>หล่ออาวุธ</DoBillsMakeWeapons.label>
   <!-- EN: smithing at -->
   <DoBillsMakeWeapons.gerund>กำลังหล่อ</DoBillsMakeWeapons.gerund>
-  <!-- EN: smith -->
+  <!-- EN: smith at -->
   <DoBillsMakeWeapons.verb>หล่อ</DoBillsMakeWeapons.verb>
   
   <!-- EN: operate on animals -->
@@ -201,42 +215,42 @@
   <DoBillsProduceDrugs.label>สังเคราะห์ยา</DoBillsProduceDrugs.label>
   <!-- EN: producing drugs at -->
   <DoBillsProduceDrugs.gerund>กำลังผลิต</DoBillsProduceDrugs.gerund>
-  <!-- EN: produce drugs -->
+  <!-- EN: produce drugs at -->
   <DoBillsProduceDrugs.verb>ผลิตยา</DoBillsProduceDrugs.verb>
   
   <!-- EN: work at refinery -->
   <DoBillsRefinery.label>ทำงานที่โรงกลั่น</DoBillsRefinery.label>
   <!-- EN: refining chemicals at -->
   <DoBillsRefinery.gerund>กำลังกลั่น</DoBillsRefinery.gerund>
-  <!-- EN: refine chemicals -->
+  <!-- EN: refine chemicals at -->
   <DoBillsRefinery.verb>กลั่นสารเคมี</DoBillsRefinery.verb>
   
   <!-- EN: make things at art bench -->
   <DoBillsSculpt.label>แกะสลัก</DoBillsSculpt.label>
   <!-- EN: sculpting at -->
   <DoBillsSculpt.gerund>กำลังแกะ</DoBillsSculpt.gerund>
-  <!-- EN: sculpt -->
+  <!-- EN: sculpt at -->
   <DoBillsSculpt.verb>แกะสลัก</DoBillsSculpt.verb>
   
   <!-- EN: smelt items -->
   <DoBillsSmelter.label>หลอมสิ่งของ</DoBillsSmelter.label>
   <!-- EN: refining at -->
   <DoBillsSmelter.gerund>กำลังสกัด</DoBillsSmelter.gerund>
-  <!-- EN: refine -->
+  <!-- EN: refine at -->
   <DoBillsSmelter.verb>สกัดแยก</DoBillsSmelter.verb>
   
   <!-- EN: make stone blocks -->
   <DoBillsStonecut.label>ตัดบล็อคหิน</DoBillsStonecut.label>
   <!-- EN: cutting stone blocks at -->
   <DoBillsStonecut.gerund>กำลังตัด</DoBillsStonecut.gerund>
-  <!-- EN: stonecut -->
+  <!-- EN: cut stone blocks at -->
   <DoBillsStonecut.verb>ตัดหิน</DoBillsStonecut.verb>
   
   <!-- EN: make things at crafting spot -->
   <DoBillsUseCraftingSpot.label>สร้างของที่จุดทำงานฝีมือ</DoBillsUseCraftingSpot.label>
   <!-- EN: crafting at -->
   <DoBillsUseCraftingSpot.gerund>กำลังสร้าง</DoBillsUseCraftingSpot.gerund>
-  <!-- EN: craft -->
+  <!-- EN: craft at -->
   <DoBillsUseCraftingSpot.verb>สร้าง</DoBillsUseCraftingSpot.verb>
   
   <!-- EN: feed animals -->
@@ -297,9 +311,9 @@
   
   <!-- EN: execute prisoners -->
   <DoExecution.label>ประหารนักโทษ</DoExecution.label>
-  <!-- EN: doing execution on -->
+  <!-- EN: executing -->
   <DoExecution.gerund>กำลังประหาร</DoExecution.gerund>
-  <!-- EN: do execution on -->
+  <!-- EN: execute -->
   <DoExecution.verb>ประหาร</DoExecution.verb>
   
   <!-- EN: drill at deep drill -->
@@ -308,6 +322,13 @@
   <Drill.gerund>กำลังเจาะ</Drill.gerund>
   <!-- EN: drill -->
   <Drill.verb>เจาะ</Drill.verb>
+  
+  <!-- EN: eject fuel -->
+  <EjectFuel.label>TODO</EjectFuel.label>
+  <!-- EN: ejecting fuel from -->
+  <EjectFuel.gerund>TODO</EjectFuel.gerund>
+  <!-- EN: eject fuel -->
+  <EjectFuel.verb>TODO</EjectFuel.verb>
   
   <!-- EN: empty egg box -->
   <EmptyEggBox.label>TODO</EmptyEggBox.label>
@@ -322,6 +343,20 @@
   <ExecuteGuiltyColonist.gerund>กำลังประหารชีวิต</ExecuteGuiltyColonist.gerund>
   <!-- EN: execute -->
   <ExecuteGuiltyColonist.verb>ประหารชีวิต</ExecuteGuiltyColonist.verb>
+  
+  <!-- EN: extract skull -->
+  <ExtractSkull.label>TODO</ExtractSkull.label>
+  <!-- EN: extracting skull of -->
+  <ExtractSkull.gerund>TODO</ExtractSkull.gerund>
+  <!-- EN: extract -->
+  <ExtractSkull.verb>TODO</ExtractSkull.verb>
+  
+  <!-- EN: extract trees -->
+  <ExtractTree.label>TODO</ExtractTree.label>
+  <!-- EN: extracting -->
+  <ExtractTree.gerund>TODO</ExtractTree.gerund>
+  <!-- EN: extract -->
+  <ExtractTree.verb>TODO</ExtractTree.verb>
   
   <!-- EN: feed prisoners -->
   <FeedPrisoner.label>ให้อาหารนักโทษ</FeedPrisoner.label>
@@ -344,6 +379,13 @@
   <!-- EN: fill -->
   <FillFermentingBarrel.verb>เติม</FillFermentingBarrel.verb>
   
+  <!-- EN: fill in -->
+  <FillIn.label>TODO</FillIn.label>
+  <!-- EN: filling in -->
+  <FillIn.gerund>TODO</FillIn.gerund>
+  <!-- EN: fill -->
+  <FillIn.verb>TODO</FillIn.verb>
+  
   <!-- EN: fix broken-down buildings -->
   <FixBrokenDownBuilding.label>ซ่อมสิ่งก่อสร้างที่พัง</FixBrokenDownBuilding.label>
   <!-- EN: replacing broken components in -->
@@ -362,7 +404,7 @@
   <GroundPenetratingScan.label>คุมเครื่องสแกนทะลวงพื้น</GroundPenetratingScan.label>
   <!-- EN: scanning at -->
   <GroundPenetratingScan.gerund>กำลังแสกน</GroundPenetratingScan.gerund>
-  <!-- EN: scan -->
+  <!-- EN: scan at -->
   <GroundPenetratingScan.verb>แสกน</GroundPenetratingScan.verb>
   
   <!-- EN: harvest crops -->
@@ -378,6 +420,13 @@
   <GrowerSow.gerund>กำลังปลูก</GrowerSow.gerund>
   <!-- EN: sow -->
   <GrowerSow.verb>ปลูก</GrowerSow.verb>
+  
+  <!-- EN: hack buildings -->
+  <Hack.label>TODO</Hack.label>
+  <!-- EN: hacking -->
+  <Hack.gerund>TODO</Hack.gerund>
+  <!-- EN: hack -->
+  <Hack.verb>TODO</Hack.verb>
   
   <!-- EN: feed animals -->
   <HandlingFeedPatientAnimals.label>ป้อนอาหารสัตว์</HandlingFeedPatientAnimals.label>
@@ -407,6 +456,13 @@
   <!-- EN: merge -->
   <HaulMerge.verb>รวมของ</HaulMerge.verb>
   
+  <!-- EN: haul to map -->
+  <HaulToPortal.label>TODO</HaulToPortal.label>
+  <!-- EN: loading -->
+  <HaulToPortal.gerund>TODO</HaulToPortal.gerund>
+  <!-- EN: load -->
+  <HaulToPortal.verb>TODO</HaulToPortal.verb>
+  
   <!-- EN: load caravan -->
   <HelpGatheringItemsForCaravan.label>โหลดขึ้นคาราวาน</HelpGatheringItemsForCaravan.label>
   <!-- EN: loading -->
@@ -432,7 +488,7 @@
   <LongRangeScan.label>คุมเครื่องแสกนระยะไกล</LongRangeScan.label>
   <!-- EN: scanning at -->
   <LongRangeScan.gerund>กำลังแสกน</LongRangeScan.gerund>
-  <!-- EN: scan -->
+  <!-- EN: scan at -->
   <LongRangeScan.verb>แสกน</LongRangeScan.verb>
   
   <!-- EN: milk animals -->
@@ -455,6 +511,20 @@
   <Open.gerund>กำลังเปิด</Open.gerund>
   <!-- EN: open -->
   <Open.verb>เปิด</Open.verb>
+  
+  <!-- EN: paint buildings -->
+  <PaintBuilding.label>TODO</PaintBuilding.label>
+  <!-- EN: painting -->
+  <PaintBuilding.gerund>TODO</PaintBuilding.gerund>
+  <!-- EN: paint -->
+  <PaintBuilding.verb>TODO</PaintBuilding.verb>
+  
+  <!-- EN: paint floor -->
+  <PaintFloor.label>TODO</PaintFloor.label>
+  <!-- EN: painting -->
+  <PaintFloor.gerund>TODO</PaintFloor.gerund>
+  <!-- EN: paint -->
+  <PaintFloor.verb>TODO</PaintFloor.verb>
   
   <!-- EN: go to bed for emergency treatment -->
   <PatientGoToBedEmergencyTreatment.label>ไปที่เตียงเพื่อรักษาฉุกเฉิน</PatientGoToBedEmergencyTreatment.label>
@@ -484,6 +554,13 @@
   <!-- EN: cut -->
   <PlantsCut.verb>ตัด</PlantsCut.verb>
   
+  <!-- EN: plant seeds -->
+  <PlantSeed.label>TODO</PlantSeed.label>
+  <!-- EN: planting -->
+  <PlantSeed.gerund>TODO</PlantSeed.gerund>
+  <!-- EN: plant -->
+  <PlantSeed.verb>TODO</PlantSeed.verb>
+  
   <!-- EN: rearm turrets -->
   <RearmTurrets.label>ขึ้นกับดักใหม่</RearmTurrets.label>
   <!-- EN: rearming -->
@@ -498,7 +575,7 @@
   <!-- EN: rope -->
   <RebalanceAnimalsInPens.verb>TODO</RebalanceAnimalsInPens.verb>
   
-  <!-- EN: refuel fuelable buildings -->
+  <!-- EN: refuel buildings -->
   <Refuel.label>เติมเชื้อเพลิงให้สิ่งก่อสร้าง</Refuel.label>
   <!-- EN: refueling -->
   <Refuel.gerund>กำลังเติม</Refuel.gerund>
@@ -519,10 +596,19 @@
   <!-- EN: release -->
   <ReleaseToWild.verb>ปล่อยสู่ป่า</ReleaseToWild.verb>
   
-  <!-- UNUSED -->
-  <Reload.label>TODO</Reload.label>
-  <Reload.gerund>TODO</Reload.gerund>
-  <Reload.verb>TODO</Reload.verb>
+  <!-- EN: remove paint -->
+  <RemovePaintBuilding.label>TODO</RemovePaintBuilding.label>
+  <!-- EN: removing paint from -->
+  <RemovePaintBuilding.gerund>TODO</RemovePaintBuilding.gerund>
+  <!-- EN: remove paint -->
+  <RemovePaintBuilding.verb>TODO</RemovePaintBuilding.verb>
+  
+  <!-- EN: remove floor paint -->
+  <RemovePaintFloor.label>TODO</RemovePaintFloor.label>
+  <!-- EN: removing paint from -->
+  <RemovePaintFloor.gerund>TODO</RemovePaintFloor.gerund>
+  <!-- EN: remove paint -->
+  <RemovePaintFloor.verb>TODO</RemovePaintFloor.verb>
   
   <!-- EN: remove roofs -->
   <RemoveRoofs.label>รื้อถอนหลังคา</RemoveRoofs.label>
@@ -538,11 +624,18 @@
   <!-- EN: repair -->
   <Repair.verb>ซ่อมแซม</Repair.verb>
   
+  <!-- EN: replant tree -->
+  <Replant.label>TODO</Replant.label>
+  <!-- EN: replanting -->
+  <Replant.gerund>TODO</Replant.gerund>
+  <!-- EN: replant -->
+  <Replant.verb>TODO</Replant.verb>
+  
   <!-- EN: do research -->
   <Research.label>ทำงานวิจัย</Research.label>
   <!-- EN: researching at -->
   <Research.gerund>กำลังวิจัย</Research.gerund>
-  <!-- EN: research -->
+  <!-- EN: research at -->
   <Research.verb>วิจัย</Research.verb>
   
   <!-- EN: shear animals -->
@@ -566,11 +659,16 @@
   <!-- EN: strip -->
   <Strip.verb>แก้ผ้า</Strip.verb>
   
-  <!-- EN: study -->
-  <StudyThing.label>ศึกษา</StudyThing.label>
+  <!-- EN: study archotech structures -->
+  <StudyArchotechStructures.label>TODO</StudyArchotechStructures.label>
   <!-- EN: studying -->
+  <StudyArchotechStructures.gerund>TODO</StudyArchotechStructures.gerund>
+  <!-- EN: study -->
+  <StudyArchotechStructures.verb>TODO</StudyArchotechStructures.verb>
+  
+  <!-- UNUSED -->
+  <StudyThing.label>ศึกษา</StudyThing.label>
   <StudyThing.gerund>กำลังศึกษา</StudyThing.gerund>
-  <!-- EN: research -->
   <StudyThing.verb>การวิจัย</StudyThing.verb>
   
   <!-- EN: take beer out of fermenting barrels -->
